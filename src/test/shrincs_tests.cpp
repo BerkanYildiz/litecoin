@@ -49,6 +49,12 @@ BOOST_AUTO_TEST_CASE(witness_scope)
     BOOST_CHECK_EQUAL(err, SCRIPT_ERR_SHRINCS_SIG);
     BOOST_CHECK_EQUAL(CountWitnessSigOps({}, output, &witness, off), 0U);
     BOOST_CHECK_EQUAL(CountWitnessSigOps({}, output, &witness, on), 32U);
+    // P2SH wrapping must not opt in to a rule defined only for native programs.
+    const uint160 script_hash{Hash160(output)};
+    const CScript wrapped{CScript() << OP_HASH160 << ToByteVector(script_hash) << OP_EQUAL};
+    const CScript script_sig{CScript() << ToByteVector(output)};
+    BOOST_CHECK(VerifyScript(script_sig, wrapped, &witness, on, checker, &err));
+    BOOST_CHECK_EQUAL(CountWitnessSigOps(script_sig, wrapped, &witness, on), 0U);
     BOOST_CHECK(VerifyScript({}, CScript() << OP_2 << data, &witness, on, checker, &err));
     BOOST_CHECK(VerifyScript({}, CScript() << OP_3 << std::vector<unsigned char>(31, 1), &witness, on, checker, &err));
     witness.stack.emplace_back();

@@ -2042,15 +2042,21 @@ bool CheckInputScripts(const CTransaction& tx, TxValidationState& state,
     if (!txdata.m_spent_outputs_ready) {
         std::vector<CTxOut> spent_outputs;
         spent_outputs.reserve(tx.vin.size());
+        bool needs_shrincs_hashes{false};
 
         for (const auto& txin : tx.vin) {
             const COutPoint& prevout = txin.prevout;
             const Coin& coin = inputs.AccessCoin(prevout);
             assert(!coin.IsSpent());
             spent_outputs.emplace_back(coin.out);
+            const auto& script = coin.out.scriptPubKey;
+            if ((flags & SCRIPT_VERIFY_REGTEST_SHRINCS) && script.size() == 2 + SHRINCS_PROGRAM_SIZE &&
+                script[0] == OP_3 && script[1] == SHRINCS_PROGRAM_SIZE) {
+                needs_shrincs_hashes = true;
+            }
         }
         // Regtest v3 signatures also need the BIP341 input amount and script hashes.
-        txdata.Init(tx, std::move(spent_outputs), /*force=*/(flags & SCRIPT_VERIFY_REGTEST_SHRINCS) != 0);
+        txdata.Init(tx, std::move(spent_outputs), /*force=*/needs_shrincs_hashes);
     }
     assert(txdata.m_spent_outputs.size() == tx.vin.size());
 

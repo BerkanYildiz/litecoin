@@ -89,8 +89,8 @@ BITCOIN_TESTS =\
   test/compilerbug_tests.cpp \
   test/compress_tests.cpp \
   test/crypto_tests.cpp \
-  test/data/shrincs.h \
   test/cuckoocache_tests.cpp \
+  test/data/shrincs.h \
   test/dbwrapper_tests.cpp \
   test/denialofservice_tests.cpp \
   test/descriptor_tests.cpp \
@@ -147,10 +147,10 @@ BITCOIN_TESTS =\
   test/script_tests.cpp \
   test/scriptnum10.h \
   test/scriptnum_tests.cpp \
-  test/shrincs_tests.cpp \
   test/scrypt_tests.cpp \
   test/serfloat_tests.cpp \
   test/serialize_tests.cpp \
+  test/shrincs_tests.cpp \
   test/settings_tests.cpp \
   test/sighash_tests.cpp \
   test/sigopcount_tests.cpp \

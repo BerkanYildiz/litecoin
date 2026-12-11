@@ -22,6 +22,7 @@ from test_framework.util import assert_equal  # noqa: E402
 
 class MigrationDemo(LitecoinTestFramework):
     def add_options(self, parser):
+        parser.set_defaults(descriptors=True)
         parser.add_argument("--reference", type=Path, required=True, help="Pinned SHRINCS reference module")
 
     def set_test_params(self):
@@ -75,6 +76,7 @@ class MigrationDemo(LitecoinTestFramework):
         secret, public = self.ref.shrincs_keygen(secrets.token_bytes(48), shape)
         dest = program_to_witness(WITNESS_VERSION, key_hash(public))
         payment = node.send(outputs=[{node.getnewaddress(): 1}], options={"change_address": dest})
+        assert payment["complete"], payment
         parent = from_hex(CTransaction(), node.gettransaction(payment["txid"])["hex"])
         self.generate(node, 1)
         self.spend(parent, secret, public, 0)
@@ -89,6 +91,7 @@ class MigrationDemo(LitecoinTestFramework):
         self.sync_mempools()
         self.generate(node, 1)
         parent = get_hogex_tx(node)
+        assert parent is not None
         secret, restored = self.ref.shrincs_keygen(seed, shape)
         assert_equal(restored, public)
         self.spend(parent, secret, restored, None)
