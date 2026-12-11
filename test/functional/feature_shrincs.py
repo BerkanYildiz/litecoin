@@ -9,7 +9,13 @@ from decimal import Decimal
 from pathlib import Path
 
 from test_framework.address import ADDRESS_BCRT1_P2WSH_OP_TRUE, program_to_witness
-from test_framework.blocktools import COINBASE_MATURITY, add_witness_commitment, create_block, create_coinbase
+from test_framework.blocktools import (
+    COINBASE_MATURITY,
+    NORMAL_GBT_REQUEST_PARAMS,
+    add_witness_commitment,
+    create_block,
+    create_coinbase,
+)
 from test_framework.messages import COIN, COutPoint, CTransaction, CTxIn, CTxInWitness, CTxOut
 from test_framework.script import CScript, OP_TRUE, SIGHASH_DEFAULT, TaggedHash, TaprootSignatureHash
 from test_framework.script_util import program_to_witness_script, script_to_p2wsh_script
@@ -107,7 +113,7 @@ class ShrincsTest(BitcoinTestFramework):
         add_witness_commitment(block)
         block.solve()
         reason = node.submitblock(block.serialize().hex())
-        assert reason and "script-verify-flag" in reason, reason
+        assert reason and "Invalid SHRINCS signature" in reason, reason
         assert_equal(node.getbestblockhash(), tip)
 
     def check_mutations(self, tx):
@@ -157,6 +163,7 @@ class ShrincsTest(BitcoinTestFramework):
         self.restart_node(0, ["-acceptnonstdtxn=0"])
         result = node.testmempoolaccept([spends["compact"].serialize().hex()])[0]
         assert_equal(result["allowed"], False)
+        assert_equal(result["reject-reason"], "bad-txns-nonstandard-inputs")
         self.restart_node(0)
 
         for name in ("compact", "recovery"):
@@ -176,6 +183,10 @@ class ShrincsTest(BitcoinTestFramework):
         self.check_rejected(swapped)
         for name in ("two_inputs", "ten_payments_and_change"):
             self.broadcast(name, spends[name])
+        template = node.getblocktemplate(NORMAL_GBT_REQUEST_PARAMS)
+        costs = {entry["txid"]: entry["sigops"] for entry in template["transactions"]}
+        assert_equal(costs[spends["two_inputs"].hash], 64)
+        assert_equal(costs[spends["ten_payments_and_change"].hash], 32)
         self.generatetoaddress(node, 1, ADDRESS_BCRT1_P2WSH_OP_TRUE)
         assert_equal(node.getrawmempool(), [])
         for tx in spends.values():

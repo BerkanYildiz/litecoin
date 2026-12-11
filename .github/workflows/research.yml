@@ -31,10 +31,18 @@ jobs:
         run: |
           ./autogen.sh
           ./configure CC=clang CXX=clang++ CXXFLAGS="-O1 -g0" CFLAGS="-O1 -g0" --without-gui --without-bdb --enable-bench --disable-fuzz-binary --disable-shared --enable-reduce-exports
-      - name: Build
+      - name: Build node
+        run: make -j4 -C src litecoind litecoin-cli
+      - name: Regtest
+        run: python3 test/functional/feature_shrincs.py
+      - name: Wallet demo
+        if: always() && hashFiles('src/litecoind') != ''
         run: |
-          make -j4 -C src litecoind litecoin-cli
-          make -j4
+          curl -fsSL https://raw.githubusercontent.com/SHRINCS/shrincs-bip/dca921a87d3829b432669bca73ca5086ef8f8b5f/impl/shrincs.py -o "$RUNNER_TEMP/shrincs.py"
+          python3 contrib/ltc-shrincs/demo.py --descriptors --reference "$RUNNER_TEMP/shrincs.py"
+      - name: Build all
+        if: always()
+        run: make -j4 -k
       - if: always()
         run: ccache -s
       - if: always()
@@ -43,11 +51,10 @@ jobs:
           path: .ccache
           key: shrincs-clang-${{ github.run_id }}
       - name: SHRINCS
-        if: hashFiles('test/functional/feature_shrincs.py') != ''
+        if: always() && hashFiles('src/test/test_litecoin') != ''
         run: |
           src/test/test_litecoin --run_test='*shrincs*'
           src/bench/bench_litecoin -filter='SHRINCS.*'
-          python3 test/functional/feature_shrincs.py
       - name: Regression tests
         if: success() || failure()
         run: |
