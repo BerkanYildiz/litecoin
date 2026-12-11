@@ -25,6 +25,7 @@ bench_bench_litecoin_SOURCES = \
   bench/checkblock.cpp \
   bench/checkqueue.cpp \
   bench/crypto_hash.cpp \
+  bench/shrincs.cpp \
   bench/data.cpp \
   bench/data.h \
   bench/descriptors.cpp \

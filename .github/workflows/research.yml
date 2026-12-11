@@ -25,13 +25,16 @@ jobs:
       - name: Dependencies
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends libtool automake pkg-config bsdextrautils libevent-dev libboost-dev libsqlite3-dev libfmt-dev libssl-dev ccache clang
+          sudo apt-get install -y --no-install-recommends libtool automake pkg-config bsdextrautils libevent-dev libboost-dev libsqlite3-dev libfmt-dev libssl-dev ccache clang python3-dev
+          python3 -m pip install --break-system-packages blake3 ./test/functional/litecoin_scrypt
       - name: Configure
         run: |
           ./autogen.sh
-          ./configure CC=clang CXX=clang++ CXXFLAGS="-O1 -g0" CFLAGS="-O1 -g0" --without-gui --without-bdb --disable-bench --disable-fuzz-binary --disable-shared --enable-reduce-exports
+          ./configure CC=clang CXX=clang++ CXXFLAGS="-O1 -g0" CFLAGS="-O1 -g0" --without-gui --without-bdb --enable-bench --disable-fuzz-binary --disable-shared --enable-reduce-exports
       - name: Build
-        run: make -j4
+        run: |
+          make -j4 -C src litecoind litecoin-cli
+          make -j4
       - if: always()
         run: ccache -s
       - if: always()
@@ -42,12 +45,13 @@ jobs:
       - name: SHRINCS
         if: hashFiles('test/functional/feature_shrincs.py') != ''
         run: |
-          src/test/test_litecoin --run_test='*shrincs*' --log_level=test_suite
-          python3 test/functional/feature_shrincs.py --loglevel=DEBUG
+          src/test/test_litecoin --run_test='*shrincs*'
+          src/bench/bench_litecoin -filter='SHRINCS.*'
+          python3 test/functional/feature_shrincs.py
       - name: Regression tests
         if: success() || failure()
         run: |
           if [ -x src/test/test_litecoin ] && [ -x src/litecoind ]; then
-            src/test/test_litecoin -l error -- -printtoconsole=0
+            src/test/test_litecoin -l error
             python3 test/functional/test_runner.py -j4 feature_taproot p2p_segwit mweb_basic mweb_weight mweb_mempool mweb_mining
           fi
