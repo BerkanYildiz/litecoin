@@ -1,0 +1,53 @@
+name: Litecoin SHRINCS validation
+on:
+  push:
+    branches: [pq/validation-shrincs]
+permissions:
+  contents: read
+jobs:
+  linux:
+    if: github.repository == 'BerkanYildiz/litecoin'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      CCACHE_DIR: ${{ github.workspace }}/.ccache
+      CCACHE_MAXSIZE: 750M
+      CCACHE_COMPRESS: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/cache/restore@v4
+        with:
+          path: .ccache
+          key: shrincs-clang-${{ github.run_id }}
+          restore-keys: shrincs-clang-
+      - name: Dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libtool automake pkg-config bsdextrautils libevent-dev libboost-dev libsqlite3-dev libfmt-dev libssl-dev ccache clang
+      - name: Configure
+        run: |
+          ./autogen.sh
+          ./configure CC=clang CXX=clang++ CXXFLAGS="-O1 -g0" CFLAGS="-O1 -g0" --without-gui --without-bdb --disable-bench --disable-fuzz-binary --disable-shared --enable-reduce-exports
+      - name: Build
+        run: make -j4
+      - if: always()
+        run: ccache -s
+      - if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .ccache
+          key: shrincs-clang-${{ github.run_id }}
+      - name: SHRINCS
+        if: hashFiles('test/functional/feature_shrincs.py') != ''
+        run: |
+          src/test/test_litecoin --run_test='*shrincs*' --log_level=test_suite
+          python3 test/functional/feature_shrincs.py --loglevel=DEBUG
+      - name: Regression tests
+        if: success() || failure()
+        run: |
+          if [ -x src/test/test_litecoin ] && [ -x src/litecoind ]; then
+            src/test/test_litecoin -l error -- -printtoconsole=0
+            python3 test/functional/test_runner.py -j4 feature_taproot p2p_segwit mweb_basic mweb_weight mweb_mempool mweb_mining
+          fi
