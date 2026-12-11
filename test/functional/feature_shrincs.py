@@ -109,7 +109,8 @@ class ShrincsTest(BitcoinTestFramework):
         node = self.nodes[0]
         tip = node.getbestblockhash()
         header = node.getblockheader(tip)
-        block = create_block(int(tip, 16), create_coinbase(header["height"] + 1), header["time"] + 1, txlist=[tx])
+        block = create_block(int(tip, 16), create_coinbase(header["height"] + 1), header["time"] + 1,
+                             version=0x20000000, txlist=[tx])
         add_witness_commitment(block)
         block.solve()
         reason = node.submitblock(block.serialize().hex())
@@ -148,7 +149,7 @@ class ShrincsTest(BitcoinTestFramework):
     def run_test(self):
         node = self.nodes[0]
         coinbase, funding, spends = signed_transactions(json.loads(FIXTURES.read_text(encoding="ascii")))
-        first = create_block(int(node.getbestblockhash(), 16), coinbase)
+        first = create_block(int(node.getbestblockhash(), 16), coinbase, version=0x20000000)
         first.solve()
         assert_equal(node.submitblock(first.serialize().hex()), None)
         self.generatetoaddress(node, COINBASE_MATURITY - 1, ADDRESS_BCRT1_P2WSH_OP_TRUE)

@@ -44,3 +44,34 @@ jobs:
           name: regtest-output
           path: ${{ runner.temp }}/regtest-output.txt
           retention-days: 1
+      - name: Wallet demo
+        if: always() && hashFiles('src/litecoind') != ''
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/SHRINCS/shrincs-bip/dca921a87d3829b432669bca73ca5086ef8f8b5f/impl/shrincs.py -o "$RUNNER_TEMP/shrincs.py"
+          python3 contrib/ltc-shrincs/demo.py --descriptors --reference "$RUNNER_TEMP/shrincs.py"
+          python3 contrib/ltc-shrincs/generate.py "$RUNNER_TEMP/shrincs.py"
+      - name: Build all
+        if: always()
+        run: make -j4 -k
+      - if: always()
+        run: ccache -s
+      - if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .ccache
+          key: shrincs-clang-${{ github.run_id }}
+      - name: SHRINCS
+        if: always() && hashFiles('src/test/test_litecoin') != ''
+        run: |
+          src/test/test_litecoin --run_test='*shrincs*'
+          src/bench/bench_litecoin -filter='SHRINCS.*'
+      - name: Regression tests
+        if: success() || failure()
+        run: |
+          if [ -x src/test/test_litecoin ] && [ -x src/litecoind ]; then
+            src/test/test_litecoin -l error
+            python3 test/functional/test_runner.py -j4 feature_shrincs feature_taproot p2p_segwit mweb_basic mweb_weight mweb_mempool mweb_mining
+          else
+            echo 'Missing a required binary'
+            exit 1
+          fi
