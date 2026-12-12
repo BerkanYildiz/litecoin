@@ -1,0 +1,42 @@
+Windows x86-64, local two-node regtest replay
+litecoind.exe SHA256 0d927a47f42d4979febcc5eee496230871b321a13ce6a2b0a1183e512385740b
+interop.exe SHA256 ab7cde86b42101a8ed23d0341fc5e3c3a64ba02ea005b288946af522c9f42e7e
+regtest.py SHA256 89fbd0ae60ce1eba1599aed78beb97f5739760990cc1322fd030c77868aca749
+
+pq-x86_64.zip  fresh/vectors.json  SHA256 f6752924a4d92178a7e3dbfb91c53fc28805876b6fbcc7fe774da58916adec7a
+2026-12-12T14:49:56.606000Z TestFramework (INFO): Go verified both sets of signatures and all 14 transaction digests
+2026-12-12T14:49:56.630000Z TestFramework (INFO): go ML-DSA-44 1030 vB accepted
+2026-12-12T14:49:56.645000Z TestFramework (INFO): go ML-DSA-44+Schnorr 1054 vB accepted
+2026-12-12T14:49:56.677000Z TestFramework (INFO): go Falcon-padded-512 488 vB accepted
+2026-12-12T14:49:56.682000Z TestFramework (INFO): go Falcon-padded-512+Schnorr 512 vB accepted
+2026-12-12T14:49:56.708000Z TestFramework (INFO): liboqs ML-DSA-44 1030 vB accepted
+2026-12-12T14:49:56.724000Z TestFramework (INFO): liboqs ML-DSA-44+Schnorr 1054 vB accepted
+2026-12-12T14:49:56.738000Z TestFramework (INFO): liboqs Falcon-padded-512 488 vB accepted
+2026-12-12T14:49:56.757000Z TestFramework (INFO): liboqs Falcon-padded-512+Schnorr 512 vB accepted
+2026-12-12T14:49:56.772000Z TestFramework (INFO): restored ML-DSA-44+Schnorr 1054 vB accepted
+2026-12-12T14:49:56.790000Z TestFramework (INFO): restored ML-DSA-44+Schnorr 1054 vB accepted
+2026-12-12T14:49:56.817000Z TestFramework (INFO): restored ML-DSA-44+Schnorr 1054 vB accepted
+2026-12-12T14:49:56.850000Z TestFramework (INFO): restored ML-DSA-44+Schnorr 1054 vB accepted
+2026-12-12T14:49:56.881000Z TestFramework (INFO): restored ML-DSA-44+Schnorr 1054 vB accepted
+2026-12-12T14:49:56.912000Z TestFramework (INFO): restored ML-DSA-44+Schnorr 1054 vB accepted
+2026-12-12T14:49:57.333000Z TestFramework (INFO): Eight comparison and six restored spends confirmed on both nodes
+2026-12-12T14:49:57.488000Z TestFramework (INFO): Tests successful
+
+pq-aarch64.zip  fresh/vectors.json  SHA256 17315ce0f680240078b3cf96515ea7330de7960c08680b107ffa356eff5e540c
+2026-12-12T14:49:59.538000Z TestFramework (INFO): Go verified both sets of signatures and all 14 transaction digests
+2026-12-12T14:49:59.586000Z TestFramework (INFO): go ML-DSA-44 1030 vB accepted
+2026-12-12T14:49:59.616000Z TestFramework (INFO): go ML-DSA-44+Schnorr 1054 vB accepted
+2026-12-12T14:49:59.646000Z TestFramework (INFO): go Falcon-padded-512 488 vB accepted
+2026-12-12T14:49:59.678000Z TestFramework (INFO): go Falcon-padded-512+Schnorr 512 vB accepted
+2026-12-12T14:49:59.707000Z TestFramework (INFO): liboqs ML-DSA-44 1030 vB accepted
+2026-12-12T14:49:59.740000Z TestFramework (INFO): liboqs ML-DSA-44+Schnorr 1054 vB accepted
+2026-12-12T14:49:59.770000Z TestFramework (INFO): liboqs Falcon-padded-512 488 vB accepted
+2026-12-12T14:49:59.803000Z TestFramework (INFO): liboqs Falcon-padded-512+Schnorr 512 vB accepted
+2026-12-12T14:49:59.834000Z TestFramework (INFO): restored ML-DSA-44+Schnorr 1054 vB accepted
+2026-12-12T14:49:59.852000Z TestFramework (INFO): restored ML-DSA-44+Schnorr 1054 vB accepted
+2026-12-12T14:49:59.858000Z TestFramework (INFO): restored ML-DSA-44+Schnorr 1054 vB accepted
+2026-12-12T14:49:59.865000Z TestFramework (INFO): restored ML-DSA-44+Schnorr 1054 vB accepted
+2026-12-12T14:49:59.880000Z TestFramework (INFO): restored ML-DSA-44+Schnorr 1054 vB accepted
+2026-12-12T14:49:59.915000Z TestFramework (INFO): restored ML-DSA-44+Schnorr 1054 vB accepted
+2026-12-12T14:50:00.014000Z TestFramework (INFO): Eight comparison and six restored spends confirmed on both nodes
+2026-12-12T14:50:00.194000Z TestFramework (INFO): Tests successful
