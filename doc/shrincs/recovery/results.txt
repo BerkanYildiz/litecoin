@@ -1,0 +1,106 @@
+Litecoin v4 and v3 regtest, Windows x64, 12 December 2026
+Tested sources a95ac14c7b15d6fe12437ffc92654840d4ba939d
+Native build and test configuration as in contrib/ltc-shrincs/comparison.md.
+PSBT, transaction, script and SHRINCS suites selected. QA script fixture git blob 6a69755a5e53f4212f265374e14f590dcbf86496.
+Logs omit working directories and per-case timing lines. The first six Falcon spends use the public backup 00..1f.
+
+falcon-public.log
+2026-12-12T16:16:18.483000Z TestFramework (INFO): Bouncy Castle reproduced all six liboqs Falcon + Schnorr scripts from the public fixture
+2026-12-12T16:16:19.690000Z TestFramework (INFO): Confirmed six 512 vB hybrid payments on both nodes using restored Falcon keys
+2026-12-12T16:16:19.848000Z TestFramework (INFO): Tests successful
+
+falcon-go.log
+=== RUN   TestRestoredFalcon
+    falcon_recovery_test.go:57: 82/0/0  supplied key: PASS  Go-derived key: REJECT  Schnorr key: MATCH
+    falcon_recovery_test.go:57: 82/0/1  supplied key: PASS  Go-derived key: REJECT  Schnorr key: MATCH
+    falcon_recovery_test.go:57: 82/0/2  supplied key: PASS  Go-derived key: REJECT  Schnorr key: MATCH
+    falcon_recovery_test.go:57: 82/1/0  supplied key: PASS  Go-derived key: REJECT  Schnorr key: MATCH
+    falcon_recovery_test.go:57: 82/1/1  supplied key: PASS  Go-derived key: REJECT  Schnorr key: MATCH
+    falcon_recovery_test.go:57: 82/1/2  supplied key: PASS  Go-derived key: REJECT  Schnorr key: MATCH
+--- PASS: TestRestoredFalcon (0.10s)
+=== RUN   TestSpends
+--- PASS: TestSpends (0.02s)
+=== RUN   TestRecovery
+--- PASS: TestRecovery (0.07s)
+PASS
+ok  	github.com/BerkanYildiz/litecoin/contrib/ltc-shrincs/interop	0.204s
+
+wallet.log
+2026-12-12T16:19:04.427000Z TestFramework (INFO): Matched both published ML-DSA-44 paths and the independent change vector
+2026-12-12T16:19:06.639000Z TestFramework (INFO): ML-DSA-44 PSBT v0, 1 in, 2 out, 1073 vB, Core extraction matched
+2026-12-12T16:19:06.829000Z TestFramework (INFO): ML-DSA-44 PSBT v2, 2 in, 2 out, 2049 vB, Core extraction matched
+2026-12-12T16:19:07.860000Z TestFramework (INFO): ML-DSA-44 + Schnorr PSBT v0, 1 in, 2 out, 1097 vB, Core extraction matched
+2026-12-12T16:19:08.067000Z TestFramework (INFO): ML-DSA-44 + Schnorr PSBT v2, 2 in, 2 out, 2098 vB, Core extraction matched
+2026-12-12T16:19:08.448000Z TestFramework (INFO): Both nodes confirmed four payments after restoring past an unused receive index
+2026-12-12T16:19:08.988000Z TestFramework (INFO): ML-DSA-44 PSBT v2, 2 in, 1 out, 2006 vB, Core extraction matched
+2026-12-12T16:19:09.622000Z TestFramework (INFO): ML-DSA-44 + Schnorr PSBT v0, 2 in, 1 out, 2055 vB, Core extraction matched
+2026-12-12T16:19:09.912000Z TestFramework (INFO): Both nodes confirmed both cold change sweeps, no test v4 UTXOs remain
+2026-12-12T16:19:10.156000Z TestFramework (INFO): Tests successful
+
+shrincs-final.log
+2026-12-12T16:19:14.879000Z TestFramework (INFO): Device A produced the 548-byte counter-zero fixture and exited without broadcasting
+2026-12-12T16:19:30.105000Z TestFramework (INFO): Device B restored the same key and both nodes confirmed the 5777-byte stateless signature
+2026-12-12T16:19:30.215000Z TestFramework (INFO): Tests successful
+
+feature_pq.log
+2026-12-12T16:18:24.683000Z TestFramework (INFO): ML-DSA-44: 1 in, 1 out, 3836 B, 4118 WU, 1030 vB, 32 sigops, 1030 policy vB
+2026-12-12T16:18:24.730000Z TestFramework (INFO): ML-DSA-44: 2 in, 1 out, 7617 B, 8022 WU, 2006 vB, 64 sigops, 2006 policy vB
+2026-12-12T16:18:24.738000Z TestFramework (INFO): ML-DSA-44: 1 in, 11 out, 4266 B, 5838 WU, 1460 vB, 32 sigops, 1460 policy vB
+2026-12-12T16:18:25.077000Z TestFramework (INFO): ML-DSA-44+Schnorr: 1 in, 1 out, 3934 B, 4216 WU, 1054 vB, 33 sigops, 1054 policy vB
+2026-12-12T16:18:25.124000Z TestFramework (INFO): ML-DSA-44+Schnorr: 2 in, 1 out, 7813 B, 8218 WU, 2055 vB, 66 sigops, 2055 policy vB
+2026-12-12T16:18:25.171000Z TestFramework (INFO): ML-DSA-44+Schnorr: 1 in, 11 out, 4364 B, 5936 WU, 1484 vB, 33 sigops, 1484 policy vB
+2026-12-12T16:18:25.495000Z TestFramework (INFO): Falcon-padded-512: 1 in, 1 out, 1667 B, 1949 WU, 488 vB, 32 sigops, 488 policy vB
+2026-12-12T16:18:25.558000Z TestFramework (INFO): Falcon-padded-512: 2 in, 1 out, 3279 B, 3684 WU, 921 vB, 64 sigops, 921 policy vB
+2026-12-12T16:18:25.589000Z TestFramework (INFO): Falcon-padded-512: 1 in, 11 out, 2097 B, 3669 WU, 918 vB, 32 sigops, 918 policy vB
+2026-12-12T16:18:25.978000Z TestFramework (INFO): Falcon-padded-512+Schnorr: 1 in, 1 out, 1765 B, 2047 WU, 512 vB, 33 sigops, 512 policy vB
+2026-12-12T16:18:26.026000Z TestFramework (INFO): Falcon-padded-512+Schnorr: 2 in, 1 out, 3475 B, 3880 WU, 970 vB, 66 sigops, 970 policy vB
+2026-12-12T16:18:26.073000Z TestFramework (INFO): Falcon-padded-512+Schnorr: 1 in, 11 out, 2195 B, 3767 WU, 942 vB, 33 sigops, 942 policy vB
+2026-12-12T16:18:26.502000Z TestFramework (INFO): SQIsign-p324-3: 1 in, 1 out, 383 B, 665 WU, 167 vB, 256 sigops, 1280 policy vB
+2026-12-12T16:18:26.645000Z TestFramework (INFO): SQIsign-p324-3: 2 in, 1 out, 711 B, 1116 WU, 279 vB, 512 sigops, 2560 policy vB
+2026-12-12T16:18:26.709000Z TestFramework (INFO): SQIsign-p324-3: 1 in, 11 out, 813 B, 2385 WU, 597 vB, 256 sigops, 1280 policy vB
+2026-12-12T16:18:27.262000Z TestFramework (INFO): SQIsign-p324-3+Schnorr: 1 in, 1 out, 481 B, 763 WU, 191 vB, 257 sigops, 1285 policy vB
+2026-12-12T16:18:27.372000Z TestFramework (INFO): SQIsign-p324-3+Schnorr: 2 in, 1 out, 907 B, 1312 WU, 328 vB, 514 sigops, 2570 policy vB
+2026-12-12T16:18:27.447000Z TestFramework (INFO): SQIsign-p324-3+Schnorr: 1 in, 11 out, 911 B, 2483 WU, 621 vB, 257 sigops, 1285 policy vB
+2026-12-12T16:18:27.542000Z TestFramework (INFO): Mixed: 6 in, 1 out, 11791 B, 12688 WU, 3172 vB, 643 sigops, 3215 policy vB
+2026-12-12T16:18:28.546000Z TestFramework (INFO): Tests successful
+
+restore.log
+2026-12-12T16:18:31.423000Z TestFramework (INFO): Wrong backup found no outputs and refused the mismatched script
+2026-12-12T16:18:31.462000Z TestFramework (INFO): ML-DSA-44 + Schnorr: discarded one offline payment and relayed the next
+2026-12-12T16:18:31.494000Z TestFramework (INFO): Falcon-padded-512 + Schnorr: discarded one offline payment and relayed the next
+2026-12-12T16:18:47.863000Z TestFramework (INFO): Restored all 12 receive and change scripts while the original signer is running
+2026-12-12T16:18:47.956000Z TestFramework (INFO): ML-DSA-44 + Schnorr: replacement accepted only on the opt-in peer
+2026-12-12T16:18:48.019000Z TestFramework (INFO): Falcon-padded-512 + Schnorr: replacement accepted only on the opt-in peer
+2026-12-12T16:18:48.682000Z TestFramework (INFO): ML-DSA-44 + Schnorr: cold restore spent receive/2 and change/0 together
+2026-12-12T16:18:48.697000Z TestFramework (INFO): Falcon-padded-512 + Schnorr: cold restore spent receive/2 and change/0 together
+2026-12-12T16:18:57.260000Z TestFramework (INFO): Both nodes agree on the two final hybrid change outputs
+2026-12-12T16:18:57.524000Z TestFramework (INFO): Tests successful
+
+shrincs.log
+2026-12-12T16:18:59.417000Z TestFramework (INFO): funding: 271 bytes, 1069 WU, 268 vB
+2026-12-12T16:18:59.479000Z TestFramework (INFO): Default regtest policy rejects an unknown witness input
+2026-12-12T16:19:01.701000Z TestFramework (INFO): compact: 697 bytes, 979 WU, 245 vB
+2026-12-12T16:19:01.860000Z TestFramework (INFO): recovery: 5926 bytes, 6208 WU, 1552 vB
+2026-12-12T16:19:01.986000Z TestFramework (INFO): Exercise multi-input and batched payments
+2026-12-12T16:19:02.050000Z TestFramework (INFO): two_inputs: 1339 bytes, 1744 WU, 436 vB
+2026-12-12T16:19:02.097000Z TestFramework (INFO): ten_payments_and_change: 1127 bytes, 2699 WU, 675 vB
+2026-12-12T16:19:02.376000Z TestFramework (INFO): Tests successful
+
+units.log
+test/psbt_tests.cpp(30): Entering test suite "psbt_tests"
+test/psbt_merge_tests.cpp(29): Entering test suite "psbt_merge_tests"
+test/psbt_finalize_tests.cpp(27): Entering test suite "psbt_finalize_tests"
+test/psbt_analysis_tests.cpp(29): Entering test suite "psbt_analysis_tests"
+test/txvalidationcache_tests.cpp(26): Entering test suite "txvalidationcache_tests"
+test/txvalidation_tests.cpp(18): Entering test suite "txvalidation_tests"
+test/transaction_tests.cpp(190): Entering test suite "transaction_tests"
+test/sigopcount_tests.cpp(26): Entering test suite "sigopcount_tests"
+test/sighash_tests.cpp(118): Entering test suite "sighash_tests"
+test/script_tests.cpp(126): Entering test suite "script_tests"
+test/script_standard_tests.cpp(20): Entering test suite "script_standard_tests"
+test/script_segwit_tests.cpp(10): Entering test suite "script_segwit_tests"
+test/script_parse_tests.cpp(12): Entering test suite "script_parse_tests"
+test/script_p2sh_tests.cpp(51): Entering test suite "script_p2sh_tests"
+test/shrincs_tests.cpp(23): Entering test suite "shrincs_tests"
+  117 test cases out of 117 passed
+  654315 assertions out of 654315 passed

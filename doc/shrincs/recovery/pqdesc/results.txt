@@ -1,0 +1,8 @@
+ML-DSA-44 360h/0h/0h creator bytes 1424 checksum #tjqfw4e3
+ML-DSA-44 360h/0h/1h creator bytes 1424 checksum #trk0v8cv
+ML-DSA-44 360h/1h/0h creator bytes 1424 checksum #cgv40rzx
+SLH-DSA-SHA2-128s 360h/0h/0h creator bytes 142 checksum #sdz4r2uy
+SLH-DSA-SHA2-128s 360h/0h/1h creator bytes 142 checksum #5kr5kntk
+SLH-DSA-SHA2-128s 360h/1h/0h creator bytes 142 checksum #s9me7k5v
+6 signatures verified after PSBT serialization
+Matched four published cases. Generated two new change examples. Used the reference stand-in only.
