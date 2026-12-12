@@ -1,0 +1,52 @@
+2026-12-12T14:02:00.948000Z TestFramework (INFO): Initializing test directory [isolated regtest]
+2026-12-12T14:02:07.869000Z TestFramework (INFO): Round 1, signing 971 ML-DSA-44 payments
+2026-12-12T14:02:10.141000Z TestFramework (INFO): ML-DSA-44, 3999386 WU, 31072 sigops, 100.41 / 32.68 ms
+2026-12-12T14:02:10.141000Z TestFramework (INFO): Round 1, signing 948 ML-DSA-44+Schnorr payments
+2026-12-12T14:02:16.918000Z TestFramework (INFO): ML-DSA-44+Schnorr, 3997576 WU, 31284 sigops, 131.41 / 35.98 ms
+2026-12-12T14:02:16.918000Z TestFramework (INFO): Round 1, signing 2051 Falcon-padded-512 payments
+2026-12-12T14:02:20.968000Z TestFramework (INFO): Falcon-padded-512, 3998207 WU, 65632 sigops, 119.16 / 40.73 ms
+2026-12-12T14:02:20.968000Z TestFramework (INFO): Round 1, signing 1953 Falcon-padded-512+Schnorr payments
+2026-12-12T14:02:33.405000Z TestFramework (INFO): Falcon-padded-512+Schnorr, 3998603 WU, 64449 sigops, 205.23 / 56.12 ms
+2026-12-12T14:02:33.405000Z TestFramework (INFO): Round 1, signing 312 SQIsign-p324-3 payments
+2026-12-12T14:02:51.490000Z TestFramework (INFO): SQIsign-p324-3, 208292 WU, 79872 sigops, 2127.65 / 598.48 ms
+2026-12-12T14:02:51.490000Z TestFramework (INFO): Round 1, signing 311 SQIsign-p324-3+Schnorr payments
+2026-12-12T14:03:11.229000Z TestFramework (INFO): SQIsign-p324-3+Schnorr, 238105 WU, 79927 sigops, 2182.13 / 721.64 ms
+2026-12-12T14:03:11.229000Z TestFramework (INFO): Round 1, signing 9007 Taproot payments
+2026-12-12T14:03:54.106000Z TestFramework (INFO): Taproot, 3999920 WU, 0 sigops, 461.53 / 141.19 ms
+2026-12-12T14:03:54.106000Z TestFramework (INFO): Round 1, signing 1497 Mixed payments
+2026-12-12T14:04:13.928000Z TestFramework (INFO): Mixed, 2051690 WU, 79862 sigops, 1708.53 / 468.92 ms
+2026-12-12T14:04:13.928000Z TestFramework (INFO): Round 2, signing 948 ML-DSA-44+Schnorr payments
+2026-12-12T14:04:20.400000Z TestFramework (INFO): ML-DSA-44+Schnorr, 3997580 WU, 31284 sigops, 131.85 / 35.83 ms
+2026-12-12T14:04:20.400000Z TestFramework (INFO): Round 2, signing 2051 Falcon-padded-512 payments
+2026-12-12T14:04:25.006000Z TestFramework (INFO): Falcon-padded-512, 3998211 WU, 65632 sigops, 161.78 / 64.30 ms
+2026-12-12T14:04:25.006000Z TestFramework (INFO): Round 2, signing 1953 Falcon-padded-512+Schnorr payments
+2026-12-12T14:04:37.730000Z TestFramework (INFO): Falcon-padded-512+Schnorr, 3998603 WU, 64449 sigops, 197.70 / 62.06 ms
+2026-12-12T14:04:37.730000Z TestFramework (INFO): Round 2, signing 312 SQIsign-p324-3 payments
+2026-12-12T14:04:55.286000Z TestFramework (INFO): SQIsign-p324-3, 208292 WU, 79872 sigops, 2138.66 / 564.02 ms
+2026-12-12T14:04:55.286000Z TestFramework (INFO): Round 2, signing 311 SQIsign-p324-3+Schnorr payments
+2026-12-12T14:05:14.355000Z TestFramework (INFO): SQIsign-p324-3+Schnorr, 238105 WU, 79927 sigops, 2049.91 / 565.65 ms
+2026-12-12T14:05:14.355000Z TestFramework (INFO): Round 2, signing 9007 Taproot payments
+2026-12-12T14:06:00.910000Z TestFramework (INFO): Taproot, 3999920 WU, 0 sigops, 552.78 / 169.57 ms
+2026-12-12T14:06:00.910000Z TestFramework (INFO): Round 2, signing 1497 Mixed payments
+2026-12-12T14:06:22.004000Z TestFramework (INFO): Mixed, 2051690 WU, 79862 sigops, 1972.07 / 649.62 ms
+2026-12-12T14:06:22.004000Z TestFramework (INFO): Round 2, signing 971 ML-DSA-44 payments
+2026-12-12T14:06:24.217000Z TestFramework (INFO): ML-DSA-44, 3999390 WU, 31072 sigops, 90.33 / 25.85 ms
+2026-12-12T14:06:24.217000Z TestFramework (INFO): Round 3, signing 2051 Falcon-padded-512 payments
+2026-12-12T14:06:28.443000Z TestFramework (INFO): Falcon-padded-512, 3998211 WU, 65632 sigops, 131.12 / 33.80 ms
+2026-12-12T14:06:28.443000Z TestFramework (INFO): Round 3, signing 1953 Falcon-padded-512+Schnorr payments
+2026-12-12T14:06:40.659000Z TestFramework (INFO): Falcon-padded-512+Schnorr, 3998603 WU, 64449 sigops, 197.79 / 57.43 ms
+2026-12-12T14:06:40.659000Z TestFramework (INFO): Round 3, signing 312 SQIsign-p324-3 payments
+2026-12-12T14:06:58.238000Z TestFramework (INFO): SQIsign-p324-3, 208292 WU, 79872 sigops, 1997.62 / 557.43 ms
+2026-12-12T14:06:58.238000Z TestFramework (INFO): Round 3, signing 311 SQIsign-p324-3+Schnorr payments
+2026-12-12T14:07:20.019000Z TestFramework (INFO): SQIsign-p324-3+Schnorr, 238105 WU, 79927 sigops, 2628.17 / 1154.80 ms
+2026-12-12T14:07:20.019000Z TestFramework (INFO): Round 3, signing 9007 Taproot payments
+2026-12-12T14:08:07.898000Z TestFramework (INFO): Taproot, 3999920 WU, 0 sigops, 482.37 / 140.65 ms
+2026-12-12T14:08:07.898000Z TestFramework (INFO): Round 3, signing 1497 Mixed payments
+2026-12-12T14:08:30.310000Z TestFramework (INFO): Mixed, 2051690 WU, 79862 sigops, 1943.05 / 638.94 ms
+2026-12-12T14:08:30.310000Z TestFramework (INFO): Round 3, signing 971 ML-DSA-44 payments
+2026-12-12T14:08:32.591000Z TestFramework (INFO): ML-DSA-44, 3999390 WU, 31072 sigops, 100.73 / 38.16 ms
+2026-12-12T14:08:32.591000Z TestFramework (INFO): Round 3, signing 948 ML-DSA-44+Schnorr payments
+2026-12-12T14:08:39.543000Z TestFramework (INFO): ML-DSA-44+Schnorr, 3997580 WU, 31284 sigops, 143.99 / 49.55 ms
+2026-12-12T14:08:39.550000Z TestFramework (INFO): Stopping nodes
+2026-12-12T14:08:40.009000Z TestFramework (INFO): Cleaning up [isolated regtest] on exit
+2026-12-12T14:08:40.009000Z TestFramework (INFO): Tests successful

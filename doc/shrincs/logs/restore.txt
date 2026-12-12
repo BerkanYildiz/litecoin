@@ -1,0 +1,13 @@
+2026-12-12T14:09:23.623000Z TestFramework (INFO): Initializing test directory [isolated regtest]
+2026-12-12T14:09:27.643000Z TestFramework (INFO): Wrong backup found no outputs and refused the mismatched script
+2026-12-12T14:09:27.676000Z TestFramework (INFO): ML-DSA-44 + Schnorr: discarded one offline payment and relayed the next
+2026-12-12T14:09:27.706000Z TestFramework (INFO): Falcon-padded-512 + Schnorr: discarded one offline payment and relayed the next
+2026-12-12T14:09:32.509000Z TestFramework (INFO): Restored all 12 receive and change scripts while the original signer is running
+2026-12-12T14:09:32.589000Z TestFramework (INFO): ML-DSA-44 + Schnorr: replacement accepted only on the opt-in peer
+2026-12-12T14:09:32.668000Z TestFramework (INFO): Falcon-padded-512 + Schnorr: replacement accepted only on the opt-in peer
+2026-12-12T14:09:34.304000Z TestFramework (INFO): ML-DSA-44 + Schnorr: cold restore spent receive/2 and change/0 together
+2026-12-12T14:09:34.320000Z TestFramework (INFO): Falcon-padded-512 + Schnorr: cold restore spent receive/2 and change/0 together
+2026-12-12T14:09:50.300000Z TestFramework (INFO): Both nodes agree on the two final hybrid change outputs
+2026-12-12T14:09:50.347000Z TestFramework (INFO): Stopping nodes
+2026-12-12T14:09:50.519000Z TestFramework (INFO): Cleaning up [isolated regtest] on exit
+2026-12-12T14:09:50.519000Z TestFramework (INFO): Tests successful
