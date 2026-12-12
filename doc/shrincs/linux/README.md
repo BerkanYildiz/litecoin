@@ -1,6 +1,6 @@
 # Linux benchmarks and independent wallet recovery checks
 
-A quantum attack or AI-assisted cryptanalysis could weaken one signature scheme. These Linux runs measure the cost of checking both signatures and test whether a second signer can recover both keys for migration. See the [Litecoin threat model](../README.md#what-could-shorten-the-migration-window).
+**Goal.** Keep LTC spendable if quantum attacks or AI-assisted cryptanalysis weaken one signature scheme. For the [proposed migration](../README.md#goal-and-design-requirements) to work, a replacement wallet must restore both keys for a hybrid payment, and ordinary nodes must be able to verify both signatures. These Linux tests measure recovery and the cost of verification.
 
 [Research supplement (PDF)](litecoin-pq-linux-recovery.pdf) · [Updated paper](../litecoin-shrincs.pdf) · [Public fixtures and reproduction guide](https://github.com/BerkanYildiz/litecoin/tree/a3ff0fbbbf856105a39ccc9f4f934e7834517da9/contrib/ltc-shrincs/interop)
 
