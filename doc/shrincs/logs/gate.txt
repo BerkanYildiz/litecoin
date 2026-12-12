@@ -1,0 +1,4 @@
+core:main Error: -regtestpq requires -regtest
+core:test Error: -regtestpq requires -regtest
+core:signet Error: -regtestpq requires -regtest
+control:regtest Error: -regtestpq requires a build with --enable-regtest-pq

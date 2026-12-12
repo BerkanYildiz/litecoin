@@ -1,0 +1,9 @@
+2026-12-12T13:25:47.935000Z TestFramework (INFO): Initializing test directory [build]\msys64\tmp\litecoin_func_test_2ds64lq8
+2026-12-12T13:25:48.909000Z TestFramework (INFO): Mining 109 blocks
+2026-12-12T13:25:49.361000Z TestFramework (INFO): Test that invalid-according-to-CLTV transactions can still appear in a block
+2026-12-12T13:25:49.486000Z TestFramework (INFO): Test that blocks must now be at least version VB_TOP_BITS
+2026-12-12T13:25:49.615000Z TestFramework (INFO): Test that invalid-according-to-CLTV transactions cannot appear in a block
+2026-12-12T13:25:50.285000Z TestFramework (INFO): Test that a version VB_TOP_BITS block with a valid-according-to-CLTV transaction is accepted
+2026-12-12T13:25:50.427000Z TestFramework (INFO): Stopping nodes
+2026-12-12T13:25:50.590000Z TestFramework (INFO): Cleaning up [build]\msys64\tmp\litecoin_func_test_2ds64lq8 on exit
+2026-12-12T13:25:50.590000Z TestFramework (INFO): Tests successful

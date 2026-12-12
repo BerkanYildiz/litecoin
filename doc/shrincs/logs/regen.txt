@@ -1,0 +1,6 @@
+funding: 282c7dd1d6e993df1bc8ed66b352dd62a32284e65c373fee9584b0de659dfd07  271 bytes  1069 WU  268 vB
+compact: a3957f01fca7ad7b4caaa57ca4ad5779cb58446a017c240f4028c9cbbac50707  697 bytes  979 WU  245 vB
+recovery: a8550e9268274a0e5fc67d195dee8608be849f34ea6a226ce3f6cd12dbd8e684  5926 bytes  6208 WU  1552 vB
+two_inputs: 9fbc38630a3deee6213807e1eca70c4de637e1a0e6ae5298a56911cbe8d9f4da  1339 bytes  1744 WU  436 vB
+ten_payments_and_change: fc2782187185551193505e8367ef952e73b609dbf04f2e5706f4bac74c5498bc  1127 bytes  2699 WU  675 vB
+All public keys, messages and signatures match.

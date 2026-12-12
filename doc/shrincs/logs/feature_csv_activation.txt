@@ -1,0 +1,18 @@
+2026-12-12T13:25:53.170000Z TestFramework (INFO): Initializing test directory [build]\msys64\tmp\litecoin_func_test_f_a5nknp
+2026-12-12T13:25:54.132000Z TestFramework (INFO): Generate blocks in the past for coinbase outputs.
+2026-12-12T13:26:00.127000Z TestFramework (INFO): Height = 430, CSV not yet active (will activate for block 432, not 431)
+2026-12-12T13:26:01.682000Z TestFramework (INFO): TESTING
+2026-12-12T13:26:01.682000Z TestFramework (INFO): Pre-Soft Fork Tests. All txs should pass.
+2026-12-12T13:26:01.682000Z TestFramework (INFO): Test version 1 txs
+2026-12-12T13:26:01.851000Z TestFramework (INFO): Test version 2 txs
+2026-12-12T13:26:02.159000Z TestFramework (INFO): Post-Soft Fork Tests.
+2026-12-12T13:26:02.159000Z TestFramework (INFO): BIP 113 tests
+2026-12-12T13:26:02.862000Z TestFramework (INFO): BIP 68 tests
+2026-12-12T13:26:02.862000Z TestFramework (INFO): Test version 1 txs - all should still pass
+2026-12-12T13:26:03.020000Z TestFramework (INFO): Test version 2 txs
+2026-12-12T13:26:05.178000Z TestFramework (INFO): BIP 112 tests
+2026-12-12T13:26:05.179000Z TestFramework (INFO): Test version 1 txs
+2026-12-12T13:26:11.487000Z TestFramework (INFO): Test version 2 txs
+2026-12-12T13:26:17.163000Z TestFramework (INFO): Stopping nodes
+2026-12-12T13:26:17.288000Z TestFramework (INFO): Cleaning up [build]\msys64\tmp\litecoin_func_test_f_a5nknp on exit
+2026-12-12T13:26:17.288000Z TestFramework (INFO): Tests successful

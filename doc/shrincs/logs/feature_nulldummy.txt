@@ -1,0 +1,10 @@
+2026-12-12T13:25:50.924000Z TestFramework (INFO): Initializing test directory [build]\msys64\tmp\litecoin_func_test_z9y6v_mu
+2026-12-12T13:25:52.221000Z TestFramework (INFO): Test 1: NULLDUMMY compliant base transactions should be accepted to mempool and mined before activation [103]
+2026-12-12T13:25:52.408000Z TestFramework (INFO): Test 2: Non-NULLDUMMY base multisig transaction should not be accepted to mempool before activation
+2026-12-12T13:25:52.443000Z TestFramework (INFO): Test 3: Non-NULLDUMMY base transactions should be accepted in a block before activation [104]
+2026-12-12T13:25:52.451000Z TestFramework (INFO): Test 4: Non-NULLDUMMY base multisig transaction is invalid after activation
+2026-12-12T13:25:52.522000Z TestFramework (INFO): Test 5: Non-NULLDUMMY P2WSH multisig transaction invalid after activation
+2026-12-12T13:25:52.616000Z TestFramework (INFO): Test 6: NULLDUMMY compliant base/witness transactions should be accepted to mempool and in block after activation [105]
+2026-12-12T13:25:52.745000Z TestFramework (INFO): Stopping nodes
+2026-12-12T13:25:52.848000Z TestFramework (INFO): Cleaning up [build]\msys64\tmp\litecoin_func_test_z9y6v_mu on exit
+2026-12-12T13:25:52.848000Z TestFramework (INFO): Tests successful

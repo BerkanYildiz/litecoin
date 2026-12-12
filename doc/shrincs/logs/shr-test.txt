@@ -1,0 +1,11 @@
+2026-12-12T13:25:22.693000Z TestFramework (INFO): Initializing test directory [build]\msys64\tmp\litecoin_func_test_scy4bjy1
+2026-12-12T13:25:23.911000Z TestFramework (INFO): funding: 271 bytes, 1069 WU, 268 vB
+2026-12-12T13:25:23.973000Z TestFramework (INFO): Default regtest policy rejects an unknown witness input
+2026-12-12T13:25:26.001000Z TestFramework (INFO): compact: 697 bytes, 979 WU, 245 vB
+2026-12-12T13:25:26.154000Z TestFramework (INFO): recovery: 5926 bytes, 6208 WU, 1552 vB
+2026-12-12T13:25:26.264000Z TestFramework (INFO): Exercise multi-input and batched payments
+2026-12-12T13:25:26.310000Z TestFramework (INFO): two_inputs: 1339 bytes, 1744 WU, 436 vB
+2026-12-12T13:25:26.358000Z TestFramework (INFO): ten_payments_and_change: 1127 bytes, 2699 WU, 675 vB
+2026-12-12T13:25:26.549000Z TestFramework (INFO): Stopping nodes
+2026-12-12T13:25:26.713000Z TestFramework (INFO): Cleaning up [build]\msys64\tmp\litecoin_func_test_scy4bjy1 on exit
+2026-12-12T13:25:26.713000Z TestFramework (INFO): Tests successful
