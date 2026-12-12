@@ -1,8 +1,12 @@
 # Can another signer spend the original output?
 
+A wallet that needs to move funds after quantum advances or AI-assisted cryptanalysis still needs the original keys. The tests below separate signature verification from restoring the ability to spend a hybrid output. See the [Litecoin threat model](../README.md#what-could-shorten-the-migration-window).
+
 The public [Litecoin regtest harness](https://github.com/BerkanYildiz/litecoin/tree/a95ac14c7b15d6fe12437ffc92654840d4ba939d/contrib/ltc-shrincs/pqdesc) uses only synthetic outputs. The fixed Falcon backup contains bytes 00 through 1f. It is public. Never send real LTC to these scripts.
 
 ## Falcon verification and recovery
+
+The original six paths below are included in the [later 8,192-key comparison](../falcon-v1/README.md). That study also tests a separate Go implementation of the deterministic recovery profile.
 
 [Six confirmed witnesses](falcon.json) cover receive and change indices 0, 1 and 2. Bouncy Castle 2.7.0 reproduced the original liboqs 0.17.0 public keys and signed the Falcon messages. The Python harness signed the Schnorr component. Two regtest nodes confirmed all six payments at 512 vB each.
 

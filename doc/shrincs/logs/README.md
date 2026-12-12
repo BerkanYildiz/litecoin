@@ -1,5 +1,7 @@
 # Regtest results for [`7f71853`](https://github.com/BerkanYildiz/litecoin/commit/7f71853ad9dcd625e3831731fb643492205d768d)
 
+A migration prompted by quantum attacks or AI-assisted cryptanalysis would consume block space and verification time. These regtest logs measure both for sample payments. Total migration costs depend on how many coins move and how wallets group them. See the [Litecoin threat model](../README.md#what-could-shorten-the-migration-window).
+
 The [original study](https://github.com/BerkanYildiz/litecoin/commit/7283db4dab269ab308bf80ed93b43243e82b6adf) and the following experiments ran on Windows 11 with GCC 16.2.0 on a Xeon E3-1245 v5. Machine-specific paths have been shortened. The [build guide](../../../contrib/ltc-shrincs/comparison.md) describes the walletless build and test selection.
 
 - [Hybrid recovery and fee replacement](restore.txt) and [the v4 regression run](pq-rerun.txt)

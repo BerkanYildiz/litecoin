@@ -1,6 +1,8 @@
 # Deterministic Falcon-512 recovery results
 
-[Profile and reproduction commands](https://github.com/BerkanYildiz/litecoin/blob/694e9a26afbbc4764dea024ef49bbfebf99b7d6c/contrib/ltc-shrincs/pqdesc/profile/README.md) · [Counts](summary.csv) · [All 8,192 public paths](programs.zip) · [Three rounding cases](rounding.csv)
+A quantum attack on Schnorr or AI-assisted cryptanalysis of Falcon could force a wallet to migrate. A hybrid output still requires both signatures. This study asks whether a replacement wallet can reproduce both keys and authorize the transfer. See the [Litecoin threat model](../README.md#what-could-shorten-the-migration-window).
+
+[Profile and reproduction commands](https://github.com/BerkanYildiz/litecoin/blob/ab4ae51c5aa5a8f71369bfa8c2e1c7779abe9203/contrib/ltc-shrincs/pqdesc/profile/README.md) · [Counts](summary.csv) · [All 8,192 public paths](programs.zip) · [Three rounding cases](rounding.csv)
 
 **Only public test backups and isolated regtest nodes were used.** The experiment measures whether a signer can recreate the original key pair and spend a coin locked to it. It does not evaluate production custody or establish the security of Falcon.
 

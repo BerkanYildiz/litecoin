@@ -1,10 +1,12 @@
 # Linux benchmarks and independent wallet recovery checks
 
+A quantum attack or AI-assisted cryptanalysis could weaken one signature scheme. These Linux runs measure the cost of checking both signatures and test whether a second signer can recover both keys for migration. See the [Litecoin threat model](../README.md#what-could-shorten-the-migration-window).
+
 [Research supplement (PDF)](litecoin-pq-linux-recovery.pdf) · [Updated paper](../litecoin-shrincs.pdf) · [Public fixtures and reproduction guide](https://github.com/BerkanYildiz/litecoin/tree/a3ff0fbbbf856105a39ccc9f4f934e7834517da9/contrib/ltc-shrincs/interop)
 
 **Regtest only. Never send real LTC to these scripts.** The node code under test is [7f71853](https://github.com/BerkanYildiz/litecoin/commit/7f71853ad9dcd625e3831731fb643492205d768d). The [fork workflow and test tools](https://github.com/BerkanYildiz/litecoin/compare/7f71853ad9dcd625e3831731fb643492205d768d...a3ff0fbbbf856105a39ccc9f4f934e7834517da9) are separate from the upstream change.
 
-**Later Windows test.** [Bouncy Castle restored all six Falcon hybrids](../recovery/README.md). Go verified the six confirmed signatures with the supplied keys and rejected them with its own backup-derived keys. These Linux measurements and their PDF describe the earlier Go comparison.
+**Later Windows tests.** [Bouncy Castle restored all six Falcon hybrids](../recovery/README.md). Go verified the six confirmed signatures with the supplied keys and rejected them with its own backup-derived keys. A [separate Windows study](../falcon-v1/README.md) recovered all 8,192 Falcon hybrid keys with a modified Go generator, Bouncy Castle and liboqs. The Linux measurements here use the original Go generator.
 
 ## What restored successfully
 

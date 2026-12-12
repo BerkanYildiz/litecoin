@@ -1,5 +1,7 @@
 # Reproduce the PQDESC wallet examples
 
+A wallet preparing for quantum attacks or AI-assisted cryptanalysis needs an unambiguous record of its signing rules. These offline examples test how two tools exchange descriptors and signing data. They do not establish that a payment can be recovered on Litecoin. See the [Litecoin threat model](../../README.md#what-could-shorten-the-migration-window).
+
 Run from this directory with Go 1.25 or later and Python 3.10 or later. The recorded run used Go 1.27.5, CIRCL v1.6.5 and Python 3.12.16 on Windows x64. Keep Python assertions enabled.
 
 ```sh
