@@ -1,4 +1,4 @@
-name: Litecoin SHRINCS validation
+name: Litecoin post-quantum regtest
 on:
   push:
     branches: [pq/validation-shrincs]
@@ -7,71 +7,99 @@ permissions:
 jobs:
   linux:
     if: github.repository == 'BerkanYildiz/litecoin'
-    runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: ubuntu-24.04
+            arch: x86_64
+          - runner: ubuntu-24.04-arm
+            arch: aarch64
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 60
     env:
       CCACHE_DIR: ${{ github.workspace }}/.ccache
-      CCACHE_MAXSIZE: 750M
+      CCACHE_MAXSIZE: 1G
       CCACHE_COMPRESS: true
+      OQS_ROOT: ${{ github.workspace }}/.oqs
+      RESULT: ${{ github.workspace }}/measurements
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           persist-credentials: false
-      - uses: actions/cache/restore@v4
+      - name: Identify native host
+        run: |
+          test "$(uname -m)" = "${{ matrix.arch }}"
+          mkdir -p "$RESULT"
+          git rev-parse HEAD | tee "$RESULT/workflow-commit.txt"
+          git log -1 --format=%s | tee "$RESULT/revision.txt"
+          { uname -m; lscpu; clang --version; python3 -V; } | tee "$RESULT/cpu.txt"
+      - uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: .ccache
-          key: shrincs-clang-${{ github.run_id }}
-          restore-keys: shrincs-clang-
+          key: pq-linux-${{ matrix.arch }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            pq-linux-${{ matrix.arch }}-
+            shrincs-clang-
       - name: Dependencies
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends libtool automake pkg-config bsdextrautils libevent-dev libboost-dev libsqlite3-dev libfmt-dev libssl-dev ccache clang python3-dev
+          sudo apt-get install -y --no-install-recommends libtool automake pkg-config bsdextrautils libevent-dev libboost-dev libsqlite3-dev libfmt-dev libssl-dev ccache clang python3-dev cmake ninja-build
           python3 -m pip install --break-system-packages blake3 ./test/functional/litecoin_scrypt
-      - name: Configure
+      - name: Build pinned liboqs
+        run: |
+          git clone --quiet --depth=1 -b 0.17.0 https://github.com/open-quantum-safe/liboqs.git "$RUNNER_TEMP/liboqs"
+          test "$(git -C "$RUNNER_TEMP/liboqs" rev-parse HEAD)" = 53cad902c0e2b9104de2497c0cf2c86d1f6a2b83
+          cmake -G Ninja -S "$RUNNER_TEMP/liboqs" -B "$RUNNER_TEMP/oqbuild" \
+            -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX="$OQS_ROOT" -DCMAKE_INSTALL_LIBDIR=lib \
+            -DOQS_BUILD_ONLY_LIB=ON -DBUILD_SHARED_LIBS=ON -DOQS_USE_OPENSSL=OFF -DOQS_DIST_BUILD=ON \
+            -DOQS_MINIMAL_BUILD='SIG_ml_dsa_44;SIG_falcon_padded_512;SIG_sqisign_p324_3'
+          cmake --build "$RUNNER_TEMP/oqbuild" --parallel 4 --target install
+          test -f "$OQS_ROOT/lib/liboqs.so"
+          grep -E '^#define OQS_(ENABLE_SIG|DIST|VERSION)' "$OQS_ROOT/include/oqs/oqsconfig.h" | tee "$RESULT/provider.txt"
+          echo "PKG_CONFIG_PATH=$OQS_ROOT/lib/pkgconfig" >> "$GITHUB_ENV"
+          echo "LD_LIBRARY_PATH=$OQS_ROOT/lib" >> "$GITHUB_ENV"
+          echo "LTC_REGTEST_OQS_LIB=$OQS_ROOT/lib/liboqs.so" >> "$GITHUB_ENV"
+      - name: Configure Litecoin Core
         run: |
           ./autogen.sh
-          ./configure CC=clang CXX=clang++ CXXFLAGS="-O1 -g0" CFLAGS="-O1 -g0" --without-gui --without-bdb --enable-bench --disable-fuzz-binary --disable-shared --enable-reduce-exports
-      - name: Build node
-        run: make -j4 -C src litecoind litecoin-cli
-      - name: Regtest
+          ./configure CC=clang CXX=clang++ CXXFLAGS="-O1 -g0" CFLAGS="-O1 -g0" --without-gui --without-bdb --enable-bench --disable-fuzz-binary --disable-shared --enable-reduce-exports --enable-regtest-pq
+      - name: Build node and benchmark
+        run: make -j4 -C src litecoind litecoin-cli bench/bench_pq
+      - name: Native key generation, signing and verification
         run: |
-          set -o pipefail
-          python3 test/functional/feature_shrincs.py 2>&1 | tee "$RUNNER_TEMP/regtest-output.txt"
-      - name: Regtest diagnostics
-        if: failure()
-        uses: actions/upload-artifact@v4
-        with:
-          name: regtest-output
-          path: ${{ runner.temp }}/regtest-output.txt
-          retention-days: 1
-      - name: Wallet demo
-        if: always() && hashFiles('src/litecoind') != ''
+          src/bench/bench_pq > "$RESULT/batches.csv" 2> "$RESULT/dispatch.txt"
+          cat "$RESULT/dispatch.txt"
+          test "$(wc -l < "$RESULT/batches.csv")" -eq 442
+      - name: Six modes, SHRINCS and backup recovery
+        shell: bash
         run: |
-          curl -fsSL https://raw.githubusercontent.com/SHRINCS/shrincs-bip/dca921a87d3829b432669bca73ca5086ef8f8b5f/impl/shrincs.py -o "$RUNNER_TEMP/shrincs.py"
-          python3 contrib/ltc-shrincs/demo.py --descriptors --reference "$RUNNER_TEMP/shrincs.py"
-          python3 contrib/ltc-shrincs/generate.py "$RUNNER_TEMP/shrincs.py"
-      - name: Build all
+          python3 test/functional/feature_pq.py --pq-results="$RESULT/spends.csv" 2>&1 | tee "$RESULT/pq.txt"
+          cmp "$RESULT/spends.csv" doc/shrincs/figures/pq-spends.csv
+          python3 test/functional/feature_shrincs.py 2>&1 | tee "$RESULT/shrincs.txt"
+          python3 contrib/ltc-shrincs/restore.py 2>&1 | tee "$RESULT/restore.txt"
+      - name: Full and mixed blocks
+        shell: bash
+        run: |
+          python3 contrib/ltc-shrincs/bench_blocks.py --rounds=1 --results="$RESULT/blocks.csv" 2>&1 | tee "$RESULT/blocks.txt"
+          test "$(wc -l < "$RESULT/blocks.csv")" -eq 9
+      - name: Save measurements
         if: always()
-        run: make -j4 -k
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: pq-${{ matrix.arch }}
+          path: measurements/
+          if-no-files-found: error
+          retention-days: 30
+      - name: Build native tests
+        if: always() && hashFiles('src/litecoind') != ''
+        run: make -j4 -C src test/test_litecoin
       - if: always()
         run: ccache -s
       - if: always()
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: .ccache
-          key: shrincs-clang-${{ github.run_id }}
-      - name: SHRINCS
-        if: always() && hashFiles('src/test/test_litecoin') != ''
-        run: |
-          src/test/test_litecoin --run_test='*shrincs*'
-          src/bench/bench_litecoin -filter='SHRINCS.*'
-      - name: Regression tests
-        if: success() || failure()
-        run: |
-          if [ -x src/test/test_litecoin ] && [ -x src/litecoind ]; then
-            src/test/test_litecoin -l error
-            python3 test/functional/test_runner.py -j4 feature_shrincs feature_taproot p2p_segwit mweb_basic mweb_weight mweb_mempool mweb_mining
-          else
-            echo 'Missing a required binary'
-            exit 1
-          fi
+          key: pq-linux-${{ matrix.arch }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Native test suite
+        run: src/test/test_litecoin -l error
