@@ -1,0 +1,110 @@
+{
+  "paths": 4096,
+  "backups": 64,
+  "sha256": "b4e935b2205713576da3237bace018d2484cb3634177e53ad13eee4c022b92bc",
+  "funding": "d0037bc115bf2b33708823cf2f0e9f927232c7914d1e675c6282f3090705207d",
+  "stock_matches": 0,
+  "width_only_matches": 0,
+  "sampler_matches": 3835,
+  "size_vB": 512,
+  "confirmed": 12288,
+  "nodes": 2,
+  "blocks": [
+    {
+      "provider": "oqs",
+      "first_path": 0,
+      "height": 102,
+      "count": 1024,
+      "weight": 2096936,
+      "block": "6768640ffa56d7222a627891bb143b70bc91fcfc919b833345f5383066c91987"
+    },
+    {
+      "provider": "oqs",
+      "first_path": 1024,
+      "height": 103,
+      "count": 1024,
+      "weight": 2096936,
+      "block": "8244a1f2e2f405c7ab46f263b9f89fd8dcf01be865aba5c3241da223950c3aaf"
+    },
+    {
+      "provider": "oqs",
+      "first_path": 2048,
+      "height": 104,
+      "count": 1024,
+      "weight": 2096936,
+      "block": "45783d20dc1ea46c89e7ad5cd8d61967cd5dd949415ea54b0f5ff702a9562d04"
+    },
+    {
+      "provider": "oqs",
+      "first_path": 3072,
+      "height": 105,
+      "count": 1024,
+      "weight": 2096936,
+      "block": "8da8e95f27b4e1f17f1a3cbb7164647e1ada69af0118380dffe3da4211b55a4f"
+    },
+    {
+      "provider": "bc",
+      "first_path": 0,
+      "height": 106,
+      "count": 1024,
+      "weight": 2096936,
+      "block": "42a6e329f1505bdceabee7efebe3070731919e7ea7e454d1eea27b3904b7be30"
+    },
+    {
+      "provider": "bc",
+      "first_path": 1024,
+      "height": 107,
+      "count": 1024,
+      "weight": 2096936,
+      "block": "2231fc2bce77374b5e546278c9f5442a2c44c84ac99cc122c5c3f03f2875274e"
+    },
+    {
+      "provider": "bc",
+      "first_path": 2048,
+      "height": 108,
+      "count": 1024,
+      "weight": 2096936,
+      "block": "0606874c1ea5244fcb83c64c32dd8f0a7e235c4d2f0b7f641d35c929987a1bfe"
+    },
+    {
+      "provider": "bc",
+      "first_path": 3072,
+      "height": 109,
+      "count": 1024,
+      "weight": 2096936,
+      "block": "29311cac8ee70fa78de2fcf443c8426fc5d8b7cfa5f78012f8e2bc26581c9744"
+    },
+    {
+      "provider": "go",
+      "first_path": 0,
+      "height": 110,
+      "count": 1024,
+      "weight": 2096936,
+      "block": "41a0578cba8fec0d6575e77b7e98be8d12f350f1081c7298a0aa2b0e79e43531"
+    },
+    {
+      "provider": "go",
+      "first_path": 1024,
+      "height": 111,
+      "count": 1024,
+      "weight": 2096936,
+      "block": "51561ea37106c93b7131c3c5b9ad668ac70032ddeef4ad11f79a43a18839e053"
+    },
+    {
+      "provider": "go",
+      "first_path": 2048,
+      "height": 112,
+      "count": 1024,
+      "weight": 2096936,
+      "block": "2ca16bf40a6c2479e71b293e49e4ef1274f5fd089587e3030cf5bb52e255a93a"
+    },
+    {
+      "provider": "go",
+      "first_path": 3072,
+      "height": 113,
+      "count": 1024,
+      "weight": 2096936,
+      "block": "7f46268f146167495d6e70c49c2c5429fe032f754b791b80ccf24de2d18f5b55"
+    }
+  ]
+}

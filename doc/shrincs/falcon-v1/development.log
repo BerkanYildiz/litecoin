@@ -1,0 +1,15 @@
+2026-12-12T16:51:55.673000Z TestFramework (INFO): oqs: confirmed paths 0 through 1023 on both nodes
+2026-12-12T16:51:56.800000Z TestFramework (INFO): oqs: confirmed paths 1024 through 2047 on both nodes
+2026-12-12T16:51:57.862000Z TestFramework (INFO): oqs: confirmed paths 2048 through 3071 on both nodes
+2026-12-12T16:51:58.938000Z TestFramework (INFO): oqs: confirmed paths 3072 through 4095 on both nodes
+2026-12-12T16:52:00.054000Z TestFramework (INFO): bc: confirmed paths 0 through 1023 on both nodes
+2026-12-12T16:52:01.129000Z TestFramework (INFO): bc: confirmed paths 1024 through 2047 on both nodes
+2026-12-12T16:52:02.203000Z TestFramework (INFO): bc: confirmed paths 2048 through 3071 on both nodes
+2026-12-12T16:52:03.237000Z TestFramework (INFO): bc: confirmed paths 3072 through 4095 on both nodes
+2026-12-12T16:52:04.289000Z TestFramework (INFO): go: confirmed paths 0 through 1023 on both nodes
+2026-12-12T16:52:05.318000Z TestFramework (INFO): go: confirmed paths 1024 through 2047 on both nodes
+2026-12-12T16:52:06.321000Z TestFramework (INFO): go: confirmed paths 2048 through 3071 on both nodes
+2026-12-12T16:52:07.283000Z TestFramework (INFO): go: confirmed paths 3072 through 4095 on both nodes
+2026-12-12T16:52:07.412000Z TestFramework (INFO): Confirmed 12288 distinct spends of 4096 recovered keys at 512 vB each
+2026-12-12T16:52:07.482000Z TestFramework (INFO): Stopping nodes
+2026-12-12T16:52:08.218000Z TestFramework (INFO): Tests successful
