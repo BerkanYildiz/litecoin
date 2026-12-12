@@ -40,7 +40,6 @@ jobs:
           key: pq-linux-${{ matrix.arch }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             pq-linux-${{ matrix.arch }}-
-            shrincs-clang-
       - name: Dependencies
         run: |
           sudo apt-get update -qq
@@ -78,6 +77,25 @@ jobs:
           cmp "$RESULT/spends.csv" doc/shrincs/figures/pq-spends.csv
           python3 test/functional/feature_shrincs.py 2>&1 | tee "$RESULT/shrincs.txt"
           python3 contrib/ltc-shrincs/restore.py 2>&1 | tee "$RESULT/restore.txt"
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6
+        with:
+          go-version: '1.27.5'
+          cache: false
+      - name: Independent signatures, public vectors and hybrid recovery
+        working-directory: contrib/ltc-shrincs/interop
+        shell: bash
+        env:
+          CGO_ENABLED: '0'
+          GOTOOLCHAIN: local
+        run: |
+          go version | tee "$RESULT/go.txt"
+          go mod download
+          go mod verify
+          go vet ./...
+          go test -count=1 -v ./... | tee -a "$RESULT/go.txt"
+          go build -trimpath -o "$RUNNER_TEMP/interop" .
+          python3 regtest.py --configfile="$GITHUB_WORKSPACE/test/config.ini" --interop="$RUNNER_TEMP/interop" --replay 2>&1 | tee "$RESULT/replay.txt"
+          python3 regtest.py --configfile="$GITHUB_WORKSPACE/test/config.ini" --interop="$RUNNER_TEMP/interop" --output="$RESULT/fresh" 2>&1 | tee "$RESULT/interop.txt"
       - name: Full and mixed blocks
         shell: bash
         run: |
