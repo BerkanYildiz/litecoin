@@ -1,0 +1,9 @@
+2026-12-14T19:13:28.013000Z TestFramework (INFO): Initializing test directory <regtest-dir>
+2026-12-14T19:13:34.480000Z TestFramework (INFO): Both encodings verified, noncanonical alternatives refused in both directions
+2026-12-14T19:13:35.163000Z TestFramework (INFO): Round 0 full, 63 inputs, 29193 vB
+2026-12-14T19:13:36.345000Z TestFramework (INFO): Round 0 recover, 63 inputs, 24808 vB
+2026-12-14T19:13:37.242000Z TestFramework (INFO): Round 1 recover, 64 inputs, 25192 vB
+2026-12-14T19:13:37.737000Z TestFramework (INFO): Round 1 full, 64 inputs, 29436 vB
+2026-12-14T19:13:37.791000Z TestFramework (INFO): Stopping nodes
+2026-12-14T19:13:37.966000Z TestFramework (INFO): Cleaning up <regtest-dir> on exit
+2026-12-14T19:13:37.966000Z TestFramework (INFO): Tests successful

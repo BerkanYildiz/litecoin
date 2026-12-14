@@ -1,0 +1,39 @@
+2026-12-14T19:03:13.980000Z TestFramework (INFO): Initializing test directory <regtest-dir>
+2026-12-14T19:03:32.121000Z TestFramework (INFO): Both encodings verified, noncanonical alternatives refused in both directions
+2026-12-14T19:03:32.782000Z TestFramework (INFO): Round 0 full, 63 inputs, 29193 vB
+2026-12-14T19:03:33.898000Z TestFramework (INFO): Round 0 recover, 63 inputs, 25020 vB
+2026-12-14T19:03:34.781000Z TestFramework (INFO): Round 1 recover, 64 inputs, 24973 vB
+2026-12-14T19:03:35.268000Z TestFramework (INFO): Round 1 full, 64 inputs, 29436 vB
+2026-12-14T19:03:35.769000Z TestFramework (INFO): Round 2 full, 64 inputs, 29436 vB
+2026-12-14T19:03:36.619000Z TestFramework (INFO): Round 2 recover, 64 inputs, 25120 vB
+2026-12-14T19:03:37.481000Z TestFramework (INFO): Round 3 recover, 64 inputs, 25265 vB
+2026-12-14T19:03:38.018000Z TestFramework (INFO): Round 3 full, 64 inputs, 29436 vB
+2026-12-14T19:03:38.542000Z TestFramework (INFO): Round 4 full, 64 inputs, 29436 vB
+2026-12-14T19:03:39.458000Z TestFramework (INFO): Round 4 recover, 64 inputs, 25122 vB
+2026-12-14T19:03:40.363000Z TestFramework (INFO): Round 5 recover, 64 inputs, 25121 vB
+2026-12-14T19:03:40.903000Z TestFramework (INFO): Round 5 full, 64 inputs, 29436 vB
+2026-12-14T19:03:41.418000Z TestFramework (INFO): Round 6 full, 64 inputs, 29436 vB
+2026-12-14T19:03:42.416000Z TestFramework (INFO): Round 6 recover, 64 inputs, 24977 vB
+2026-12-14T19:03:43.322000Z TestFramework (INFO): Round 7 recover, 64 inputs, 25189 vB
+2026-12-14T19:03:43.835000Z TestFramework (INFO): Round 7 full, 64 inputs, 29436 vB
+2026-12-14T19:03:44.394000Z TestFramework (INFO): Round 8 full, 64 inputs, 29436 vB
+2026-12-14T19:03:45.259000Z TestFramework (INFO): Round 8 recover, 64 inputs, 25187 vB
+2026-12-14T19:03:46.100000Z TestFramework (INFO): Round 9 recover, 64 inputs, 25195 vB
+2026-12-14T19:03:46.652000Z TestFramework (INFO): Round 9 full, 64 inputs, 29436 vB
+2026-12-14T19:03:47.260000Z TestFramework (INFO): Round 10 full, 64 inputs, 29436 vB
+2026-12-14T19:03:48.601000Z TestFramework (INFO): Round 10 recover, 64 inputs, 25188 vB
+2026-12-14T19:03:49.749000Z TestFramework (INFO): Round 11 recover, 64 inputs, 24973 vB
+2026-12-14T19:03:50.364000Z TestFramework (INFO): Round 11 full, 64 inputs, 29436 vB
+2026-12-14T19:03:50.850000Z TestFramework (INFO): Round 12 full, 64 inputs, 29436 vB
+2026-12-14T19:03:52.156000Z TestFramework (INFO): Round 12 recover, 64 inputs, 25042 vB
+2026-12-14T19:03:53.282000Z TestFramework (INFO): Round 13 recover, 64 inputs, 25333 vB
+2026-12-14T19:03:54.014000Z TestFramework (INFO): Round 13 full, 64 inputs, 29436 vB
+2026-12-14T19:03:54.542000Z TestFramework (INFO): Round 14 full, 64 inputs, 29436 vB
+2026-12-14T19:03:55.384000Z TestFramework (INFO): Round 14 recover, 64 inputs, 24989 vB
+2026-12-14T19:03:56.486000Z TestFramework (INFO): Round 15 recover, 64 inputs, 24980 vB
+2026-12-14T19:03:57.125000Z TestFramework (INFO): Round 15 full, 64 inputs, 29436 vB
+2026-12-14T19:03:57.685000Z TestFramework (INFO): Round 16 full, 64 inputs, 29436 vB
+2026-12-14T19:03:58.786000Z TestFramework (INFO): Round 16 recover, 64 inputs, 25195 vB
+2026-12-14T19:03:58.850000Z TestFramework (INFO): Stopping nodes
+2026-12-14T19:03:59.076000Z TestFramework (INFO): Cleaning up <regtest-dir> on exit
+2026-12-14T19:03:59.076000Z TestFramework (INFO): Tests successful

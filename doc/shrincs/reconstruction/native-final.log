@@ -1,0 +1,275 @@
+Running 119 test cases...
+Entering test module "Litecoin Core Test Suite"
+test/psbt_tests.cpp(30): Entering test suite "psbt_tests"
+test/psbt_tests.cpp(168): Entering test case "allfields_golden_roundtrip"
+test/psbt_tests.cpp(168): Leaving test case "allfields_golden_roundtrip"; testing time: 17624us
+test/psbt_tests.cpp(199): Entering test case "signed_vectors_roundtrip"
+test/psbt_tests.cpp(199): Leaving test case "signed_vectors_roundtrip"; testing time: 5805us
+test/psbt_tests.cpp(215): Entering test case "field_subset_roundtrip"
+test/psbt_tests.cpp(215): Leaving test case "field_subset_roundtrip"; testing time: 24250us
+test/psbt_tests.cpp(269): Entering test case "v0_rejects_mweb_keytypes"
+test/psbt_tests.cpp(269): Leaving test case "v0_rejects_mweb_keytypes"; testing time: 6695us
+test/psbt_tests.cpp(320): Entering test case "v0_serialize_with_mweb_throws"
+test/psbt_tests.cpp(320): Leaving test case "v0_serialize_with_mweb_throws"; testing time: 4267us
+test/psbt_tests.cpp(336): Entering test case "duplicate_keys_rejected"
+test/psbt_tests.cpp(336): Leaving test case "duplicate_keys_rejected"; testing time: 4644us
+test/psbt_tests.cpp(395): Entering test case "unknown_and_proprietary_preserved"
+test/psbt_tests.cpp(395): Leaving test case "unknown_and_proprietary_preserved"; testing time: 4783us
+test/psbt_tests.cpp(432): Entering test case "v2_required_fields"
+test/psbt_tests.cpp(432): Leaving test case "v2_required_fields"; testing time: 4206us
+test/psbt_tests.cpp(468): Entering test case "version_gating"
+test/psbt_tests.cpp(468): Leaving test case "version_gating"; testing time: 4168us
+test/psbt_tests.cpp(503): Entering test case "mweb_ordering_enforced"
+test/psbt_tests.cpp(503): Leaving test case "mweb_ordering_enforced"; testing time: 4523us
+test/psbt_tests.cpp(523): Entering test case "kernel_pegout_encoding"
+test/psbt_tests.cpp(523): Leaving test case "kernel_pegout_encoding"; testing time: 4540us
+test/psbt_tests.cpp(557): Entering test case "decode_api_errors"
+test/psbt_tests.cpp(557): Leaving test case "decode_api_errors"; testing time: 5707us
+test/psbt_tests.cpp(596): Entering test case "mweb_addr_descriptor_validation"
+test/psbt_tests.cpp(596): Leaving test case "mweb_addr_descriptor_validation"; testing time: 6204us
+test/psbt_tests.cpp(619): Entering test case "mweb_input_triplet_without_output_id"
+test/psbt_tests.cpp(619): Leaving test case "mweb_input_triplet_without_output_id"; testing time: 4837us
+test/psbt_tests.cpp(654): Entering test case "bip174_invalid_vectors"
+test/psbt_tests.cpp(654): Leaving test case "bip174_invalid_vectors"; testing time: 6446us
+test/psbt_tests.cpp(683): Entering test case "bip174_valid_vectors"
+test/psbt_tests.cpp(683): Leaving test case "bip174_valid_vectors"; testing time: 6785us
+test/psbt_tests.cpp(714): Entering test case "get_unsigned_tx_mapping"
+test/psbt_tests.cpp(714): Leaving test case "get_unsigned_tx_mapping"; testing time: 4842us
+test/psbt_tests.cpp(788): Entering test case "get_unique_id_semantics"
+test/psbt_tests.cpp(788): Leaving test case "get_unique_id_semantics"; testing time: 7252us
+test/psbt_tests.cpp(826): Entering test case "setup_from_tx_mapping"
+test/psbt_tests.cpp(826): Leaving test case "setup_from_tx_mapping"; testing time: 5905us
+test/psbt_tests.cpp(915): Entering test case "compute_timelock"
+test/psbt_tests.cpp(915): Leaving test case "compute_timelock"; testing time: 5386us
+test/psbt_tests.cpp(981): Entering test case "add_input_rules"
+test/psbt_tests.cpp(981): Leaving test case "add_input_rules"; testing time: 5445us
+test/psbt_tests.cpp(1049): Entering test case "add_output_rules"
+test/psbt_tests.cpp(1049): Leaving test case "add_output_rules"; testing time: 4282us
+test/psbt_tests.cpp(1088): Entering test case "is_complete_mweb_requirements"
+test/psbt_tests.cpp(1088): Leaving test case "is_complete_mweb_requirements"; testing time: 20289us
+test/psbt_tests.cpp(1142): Entering test case "count_unsigned_inputs"
+test/psbt_tests.cpp(1142): Leaving test case "count_unsigned_inputs"; testing time: 5495us
+test/psbt_tests.cpp(1165): Entering test case "remove_unnecessary_transactions"
+test/psbt_tests.cpp(1165): Leaving test case "remove_unnecessary_transactions"; testing time: 4640us
+test/psbt_tests.cpp(1221): Entering test case "update_psbt_output"
+test/psbt_tests.cpp(1221): Leaving test case "update_psbt_output"; testing time: 4502us
+test/psbt_tests.cpp(1271): Entering test case "psbt_input_get_utxo"
+test/psbt_tests.cpp(1271): Leaving test case "psbt_input_get_utxo"; testing time: 4173us
+test/psbt_tests.cpp(30): Leaving test suite "psbt_tests"; testing time: 188689us
+test/psbt_merge_tests.cpp(29): Entering test suite "psbt_merge_tests"
+test/psbt_merge_tests.cpp(72): Entering test case "merge_identical_signed_is_noop"
+test/psbt_merge_tests.cpp(72): Leaving test case "merge_identical_signed_is_noop"; testing time: 4180us
+test/psbt_merge_tests.cpp(86): Entering test case "merge_disjoint_union"
+test/psbt_merge_tests.cpp(86): Leaving test case "merge_disjoint_union"; testing time: 3875us
+test/psbt_merge_tests.cpp(111): Entering test case "merge_conflicting_input_fields_fail"
+test/psbt_merge_tests.cpp(111): Leaving test case "merge_conflicting_input_fields_fail"; testing time: 4530us
+test/psbt_merge_tests.cpp(140): Entering test case "merge_conflicting_output_fields_fail"
+test/psbt_merge_tests.cpp(140): Leaving test case "merge_conflicting_output_fields_fail"; testing time: 5241us
+test/psbt_merge_tests.cpp(184): Entering test case "merge_signed_vs_alt_signed_fails"
+test/psbt_merge_tests.cpp(184): Leaving test case "merge_signed_vs_alt_signed_fails"; testing time: 4051us
+test/psbt_merge_tests.cpp(192): Entering test case "merge_kernel_rules"
+test/psbt_merge_tests.cpp(192): Leaving test case "merge_kernel_rules"; testing time: 4313us
+test/psbt_merge_tests.cpp(263): Entering test case "merge_structure_mismatch"
+test/psbt_merge_tests.cpp(263): Leaving test case "merge_structure_mismatch"; testing time: 4435us
+test/psbt_merge_tests.cpp(343): Entering test case "merge_unique_id_vs_structural"
+test/psbt_merge_tests.cpp(343): Leaving test case "merge_unique_id_vs_structural"; testing time: 4669us
+test/psbt_merge_tests.cpp(375): Entering test case "merge_unknown_proprietary_semantics"
+test/psbt_merge_tests.cpp(375): Leaving test case "merge_unknown_proprietary_semantics"; testing time: 4165us
+test/psbt_merge_tests.cpp(495): Entering test case "merge_tx_modifiable"
+test/psbt_merge_tests.cpp(495): Leaving test case "merge_tx_modifiable"; testing time: 4483us
+test/psbt_merge_tests.cpp(566): Entering test case "merge_pegin_scripts"
+test/psbt_merge_tests.cpp(566): Leaving test case "merge_pegin_scripts"; testing time: 4298us
+test/psbt_merge_tests.cpp(639): Entering test case "verify_pegin_outputs_direct"
+test/psbt_merge_tests.cpp(639): Leaving test case "verify_pegin_outputs_direct"; testing time: 4448us
+test/psbt_merge_tests.cpp(723): Entering test case "verify_mweb_amounts"
+test/psbt_merge_tests.cpp(723): Leaving test case "verify_mweb_amounts"; testing time: 4838us
+test/psbt_merge_tests.cpp(801): Entering test case "mweb_accounts_for_pegins"
+test/psbt_merge_tests.cpp(801): Leaving test case "mweb_accounts_for_pegins"; testing time: 4492us
+test/psbt_merge_tests.cpp(855): Entering test case "combine_psbts"
+test/psbt_merge_tests.cpp(855): Leaving test case "combine_psbts"; testing time: 4414us
+test/psbt_merge_tests.cpp(888): Entering test case "merge_globals_misc"
+test/psbt_merge_tests.cpp(888): Leaving test case "merge_globals_misc"; testing time: 5005us
+test/psbt_merge_tests.cpp(29): Leaving test suite "psbt_merge_tests"; testing time: 71983us
+test/psbt_finalize_tests.cpp(27): Entering test suite "psbt_finalize_tests"
+test/psbt_finalize_tests.cpp(41): Entering test case "finalize_mweb_golden"
+test/psbt_finalize_tests.cpp(41): Leaving test case "finalize_mweb_golden"; testing time: 8625us
+test/psbt_finalize_tests.cpp(58): Entering test case "finalize_pegin_golden"
+test/psbt_finalize_tests.cpp(58): Leaving test case "finalize_pegin_golden"; testing time: 6820us
+test/psbt_finalize_tests.cpp(72): Entering test case "finalize_mixed_golden"
+test/psbt_finalize_tests.cpp(72): Leaving test case "finalize_mixed_golden"; testing time: 8727us
+test/psbt_finalize_tests.cpp(85): Entering test case "finalize_fails_incomplete_mweb"
+test/psbt_finalize_tests.cpp(85): Leaving test case "finalize_fails_incomplete_mweb"; testing time: 5609us
+test/psbt_finalize_tests.cpp(112): Entering test case "finalize_fails_tampered"
+test/psbt_finalize_tests.cpp(112): Leaving test case "finalize_fails_tampered"; testing time: 4953us
+test/psbt_finalize_tests.cpp(131): Entering test case "finalize_fails_pegin_association_mismatch"
+test/psbt_finalize_tests.cpp(131): Leaving test case "finalize_fails_pegin_association_mismatch"; testing time: 4614us
+test/psbt_finalize_tests.cpp(158): Entering test case "finalize_canonical_partial_sigs"
+test/psbt_finalize_tests.cpp(158): Leaving test case "finalize_canonical_partial_sigs"; testing time: 4930us
+test/psbt_finalize_tests.cpp(27): Leaving test suite "psbt_finalize_tests"; testing time: 44521us
+test/psbt_analysis_tests.cpp(29): Entering test suite "psbt_analysis_tests"
+test/psbt_analysis_tests.cpp(54): Entering test case "analyze_canonical_role_progression"
+test/psbt_analysis_tests.cpp(54): Leaving test case "analyze_canonical_role_progression"; testing time: 4885us
+test/psbt_analysis_tests.cpp(117): Entering test case "analyze_mweb_role"
+test/psbt_analysis_tests.cpp(117): Leaving test case "analyze_mweb_role"; testing time: 4773us
+test/psbt_analysis_tests.cpp(154): Entering test case "analyze_mweb_amount_required"
+test/psbt_analysis_tests.cpp(154): Leaving test case "analyze_mweb_amount_required"; testing time: 4091us
+test/psbt_analysis_tests.cpp(190): Entering test case "analyze_fee_and_weight"
+test/psbt_analysis_tests.cpp(190): Leaving test case "analyze_fee_and_weight"; testing time: 4265us
+test/psbt_analysis_tests.cpp(243): Entering test case "analyze_rejects_pegin_without_kernel"
+test/psbt_analysis_tests.cpp(243): Leaving test case "analyze_rejects_pegin_without_kernel"; testing time: 4049us
+test/psbt_analysis_tests.cpp(277): Entering test case "analyze_rejects_unbalanced_mweb_amounts"
+test/psbt_analysis_tests.cpp(277): Leaving test case "analyze_rejects_unbalanced_mweb_amounts"; testing time: 4361us
+test/psbt_analysis_tests.cpp(314): Entering test case "analyze_invalid_amounts_and_utxos"
+test/psbt_analysis_tests.cpp(314): Leaving test case "analyze_invalid_amounts_and_utxos"; testing time: 4214us
+test/psbt_analysis_tests.cpp(29): Leaving test suite "psbt_analysis_tests"; testing time: 30821us
+test/txvalidationcache_tests.cpp(26): Entering test suite "txvalidationcache_tests"
+test/txvalidationcache_tests.cpp(28): Entering test case "tx_mempool_block_doublespend"
+test/txvalidationcache_tests.cpp(28): Leaving test case "tx_mempool_block_doublespend"; testing time: 320939us
+test/txvalidationcache_tests.cpp(160): Entering test case "checkinputs_test"
+test/txvalidationcache_tests.cpp(160): Leaving test case "checkinputs_test"; testing time: 1626545us
+test/txvalidationcache_tests.cpp(26): Leaving test suite "txvalidationcache_tests"; testing time: 1947560us
+test/txvalidation_tests.cpp(18): Entering test suite "txvalidation_tests"
+test/txvalidation_tests.cpp(23): Entering test case "tx_mempool_reject_coinbase"
+test/txvalidation_tests.cpp(23): Leaving test case "tx_mempool_reject_coinbase"; testing time: 290260us
+test/txvalidation_tests.cpp(18): Leaving test suite "txvalidation_tests"; testing time: 290287us
+test/transaction_tests.cpp(190): Entering test suite "transaction_tests"
+test/transaction_tests.cpp(192): Entering test case "tx_valid"
+test/transaction_tests.cpp(192): Leaving test case "tx_valid"; testing time: 247227us
+test/transaction_tests.cpp(281): Entering test case "tx_invalid"
+test/transaction_tests.cpp(281): Leaving test case "tx_invalid"; testing time: 59854us
+test/transaction_tests.cpp(372): Entering test case "basic_transaction_tests"
+test/transaction_tests.cpp(372): Leaving test case "basic_transaction_tests"; testing time: 4396us
+test/transaction_tests.cpp(388): Entering test case "test_Get"
+test/transaction_tests.cpp(388): Leaving test case "test_Get"; testing time: 5104us
+test/transaction_tests.cpp(486): Entering test case "test_big_witness_transaction"
+test/transaction_tests.cpp(486): Leaving test case "test_big_witness_transaction"; testing time: 5102246us
+test/transaction_tests.cpp(571): Entering test case "test_witness"
+test/transaction_tests.cpp(571): Leaving test case "test_witness"; testing time: 13042us
+test/transaction_tests.cpp(752): Entering test case "test_IsStandard"
+test/transaction_tests.cpp(752): Leaving test case "test_IsStandard"; testing time: 8376us
+test/transaction_tests.cpp(973): Entering test case "datacarrier_budget"
+test/transaction_tests.cpp(973): Leaving test case "datacarrier_budget"; testing time: 7118us
+test/transaction_tests.cpp(190): Leaving test suite "transaction_tests"; testing time: 5447611us
+test/sigopcount_tests.cpp(26): Entering test suite "sigopcount_tests"
+test/sigopcount_tests.cpp(28): Entering test case "GetSigOpCount"
+test/sigopcount_tests.cpp(28): Leaving test case "GetSigOpCount"; testing time: 4824us
+test/sigopcount_tests.cpp(108): Entering test case "GetTxSigOpCost"
+test/sigopcount_tests.cpp(108): Leaving test case "GetTxSigOpCost"; testing time: 5334us
+test/sigopcount_tests.cpp(26): Leaving test suite "sigopcount_tests"; testing time: 10221us
+test/sighash_tests.cpp(118): Entering test suite "sighash_tests"
+test/sighash_tests.cpp(120): Entering test case "sighash_test"
+test/sighash_tests.cpp(120): Leaving test case "sighash_test"; testing time: 412230us
+test/sighash_tests.cpp(163): Entering test case "sighash_from_data"
+test/sighash_tests.cpp(163): Leaving test case "sighash_from_data"; testing time: 17405us
+test/sighash_tests.cpp(118): Leaving test suite "sighash_tests"; testing time: 429693us
+test/script_tests.cpp(126): Entering test suite "script_tests"
+test/script_tests.cpp(456): Entering test case "script_build"
+test/script_tests.cpp(456): Leaving test case "script_build"; testing time: 215787us
+test/script_tests.cpp(933): Entering test case "script_json_test"
+test/script_tests.cpp(933): Leaving test case "script_json_test"; testing time: 286997us
+test/script_tests.cpp(976): Entering test case "script_PushData"
+test/script_tests.cpp(976): Leaving test case "script_PushData"; testing time: 11873us
+test/script_tests.cpp(1018): Entering test case "script_cltv_truncated"
+test/script_tests.cpp(1018): Leaving test case "script_cltv_truncated"; testing time: 13266us
+test/script_tests.cpp(1060): Entering test case "script_CHECKMULTISIG12"
+test/script_tests.cpp(1060): Leaving test case "script_CHECKMULTISIG12"; testing time: 13973us
+test/script_tests.cpp(1090): Entering test case "script_CHECKMULTISIG23"
+test/script_tests.cpp(1090): Leaving test case "script_CHECKMULTISIG23"; testing time: 25291us
+test/script_tests.cpp(1169): Entering test case "script_combineSigs"
+test/script_tests.cpp(1169): Leaving test case "script_combineSigs"; testing time: 23379us
+test/script_tests.cpp(1283): Entering test case "script_standard_push"
+test/script_tests.cpp(1283): Leaving test case "script_standard_push"; testing time: 261386us
+test/script_tests.cpp(1304): Entering test case "script_IsPushOnly_on_invalid_scripts"
+test/script_tests.cpp(1304): Leaving test case "script_IsPushOnly_on_invalid_scripts"; testing time: 37077us
+test/script_tests.cpp(1315): Entering test case "script_GetScriptAsm"
+test/script_tests.cpp(1315): Leaving test case "script_GetScriptAsm"; testing time: 32519us
+test/script_tests.cpp(1351): Entering test case "script_FindAndDelete"
+test/script_tests.cpp(1351): Leaving test case "script_FindAndDelete"; testing time: 8719us
+test/script_tests.cpp(1460): Entering test case "script_HasValidOps"
+test/script_tests.cpp(1460): Leaving test case "script_HasValidOps"; testing time: 6915us
+test/script_tests.cpp(1719): Entering test case "script_assets_test"
+test/script_tests.cpp(1725): warning: in "script_tests/script_assets_test": Variable DIR_UNIT_TEST_DATA unset, skipping script_assets_test
+Test case script_tests/script_assets_test did not check any assertions
+test/script_tests.cpp(1719): Leaving test case "script_assets_test"; testing time: 12276us
+test/script_tests.cpp(1748): Entering test case "bip341_keypath_test_vectors"
+test/script_tests.cpp(1748): Leaving test case "bip341_keypath_test_vectors"; testing time: 8843us
+test/script_tests.cpp(126): Leaving test suite "script_tests"; testing time: 958950us
+test/script_standard_tests.cpp(20): Entering test suite "script_standard_tests"
+test/script_standard_tests.cpp(22): Entering test case "dest_default_is_no_dest"
+test/script_standard_tests.cpp(22): Leaving test case "dest_default_is_no_dest"; testing time: 9518us
+test/script_standard_tests.cpp(28): Entering test case "script_standard_Solver_success"
+test/script_standard_tests.cpp(28): Leaving test case "script_standard_Solver_success"; testing time: 40677us
+test/script_standard_tests.cpp(137): Entering test case "script_standard_Solver_failure"
+test/script_standard_tests.cpp(137): Leaving test case "script_standard_Solver_failure"; testing time: 8719us
+test/script_standard_tests.cpp(193): Entering test case "script_standard_ExtractDestination"
+test/script_standard_tests.cpp(193): Leaving test case "script_standard_ExtractDestination"; testing time: 6193us
+test/script_standard_tests.cpp(259): Entering test case "script_standard_GetScriptFor_"
+test/script_standard_tests.cpp(259): Leaving test case "script_standard_GetScriptFor_"; testing time: 24840us
+test/script_standard_tests.cpp(326): Entering test case "script_standard_taproot_builder"
+test/script_standard_tests.cpp(326): Leaving test case "script_standard_taproot_builder"; testing time: 5125us
+test/script_standard_tests.cpp(392): Entering test case "bip341_spk_test_vectors"
+test/script_standard_tests.cpp(392): Leaving test case "bip341_spk_test_vectors"; testing time: 5980us
+test/script_standard_tests.cpp(20): Leaving test suite "script_standard_tests"; testing time: 101322us
+test/script_segwit_tests.cpp(10): Entering test suite "script_segwit_tests"
+test/script_segwit_tests.cpp(12): Entering test case "IsPayToWitnessScriptHash_Valid"
+test/script_segwit_tests.cpp(12): Leaving test case "IsPayToWitnessScriptHash_Valid"; testing time: 4588us
+test/script_segwit_tests.cpp(24): Entering test case "IsPayToWitnessScriptHash_Invalid_NotOp0"
+test/script_segwit_tests.cpp(24): Leaving test case "IsPayToWitnessScriptHash_Invalid_NotOp0"; testing time: 3908us
+test/script_segwit_tests.cpp(32): Entering test case "IsPayToWitnessScriptHash_Invalid_Size"
+test/script_segwit_tests.cpp(32): Leaving test case "IsPayToWitnessScriptHash_Invalid_Size"; testing time: 4374us
+test/script_segwit_tests.cpp(40): Entering test case "IsPayToWitnessScriptHash_Invalid_Nop"
+test/script_segwit_tests.cpp(40): Leaving test case "IsPayToWitnessScriptHash_Invalid_Nop"; testing time: 5143us
+test/script_segwit_tests.cpp(48): Entering test case "IsPayToWitnessScriptHash_Invalid_EmptyScript"
+test/script_segwit_tests.cpp(48): Leaving test case "IsPayToWitnessScriptHash_Invalid_EmptyScript"; testing time: 4717us
+test/script_segwit_tests.cpp(54): Entering test case "IsPayToWitnessScriptHash_Invalid_Pushdata"
+test/script_segwit_tests.cpp(54): Leaving test case "IsPayToWitnessScriptHash_Invalid_Pushdata"; testing time: 5238us
+test/script_segwit_tests.cpp(93): Entering test case "IsWitnessProgram_Valid"
+test/script_segwit_tests.cpp(93): Leaving test case "IsWitnessProgram_Valid"; testing time: 4831us
+test/script_segwit_tests.cpp(113): Entering test case "IsWitnessProgram_Invalid_Version"
+test/script_segwit_tests.cpp(113): Leaving test case "IsWitnessProgram_Invalid_Version"; testing time: 7766us
+test/script_segwit_tests.cpp(121): Entering test case "IsWitnessProgram_Invalid_Size"
+test/script_segwit_tests.cpp(121): Leaving test case "IsWitnessProgram_Invalid_Size"; testing time: 5121us
+test/script_segwit_tests.cpp(134): Entering test case "IsWitnessProgram_Invalid_Nop"
+test/script_segwit_tests.cpp(134): Leaving test case "IsWitnessProgram_Invalid_Nop"; testing time: 5328us
+test/script_segwit_tests.cpp(142): Entering test case "IsWitnessProgram_Invalid_EmptyScript"
+test/script_segwit_tests.cpp(142): Leaving test case "IsWitnessProgram_Invalid_EmptyScript"; testing time: 5071us
+test/script_segwit_tests.cpp(148): Entering test case "IsWitnessProgram_Invalid_Pushdata"
+test/script_segwit_tests.cpp(148): Leaving test case "IsWitnessProgram_Invalid_Pushdata"; testing time: 5503us
+test/script_segwit_tests.cpp(10): Leaving test suite "script_segwit_tests"; testing time: 62055us
+test/script_parse_tests.cpp(12): Entering test suite "script_parse_tests"
+test/script_parse_tests.cpp(13): Entering test case "parse_script"
+test/script_parse_tests.cpp(13): Leaving test case "parse_script"; testing time: 175us
+test/script_parse_tests.cpp(12): Leaving test suite "script_parse_tests"; testing time: 210us
+test/script_p2sh_tests.cpp(51): Entering test suite "script_p2sh_tests"
+test/script_p2sh_tests.cpp(53): Entering test case "sign"
+test/script_p2sh_tests.cpp(53): Leaving test case "sign"; testing time: 10169us
+test/script_p2sh_tests.cpp(125): Entering test case "norecurse"
+test/script_p2sh_tests.cpp(125): Leaving test case "norecurse"; testing time: 4994us
+test/script_p2sh_tests.cpp(152): Entering test case "set"
+test/script_p2sh_tests.cpp(152): Leaving test case "set"; testing time: 9593us
+test/script_p2sh_tests.cpp(205): Entering test case "is"
+test/script_p2sh_tests.cpp(205): Leaving test case "is"; testing time: 5252us
+test/script_p2sh_tests.cpp(245): Entering test case "switchover"
+test/script_p2sh_tests.cpp(245): Leaving test case "switchover"; testing time: 5238us
+test/script_p2sh_tests.cpp(265): Entering test case "AreInputsStandard"
+test/script_p2sh_tests.cpp(265): Leaving test case "AreInputsStandard"; testing time: 7697us
+test/script_p2sh_tests.cpp(51): Leaving test suite "script_p2sh_tests"; testing time: 43158us
+test/shrincs_tests.cpp(26): Entering test suite "shrincs_tests"
+test/shrincs_tests.cpp(28): Entering test case "regtest_only"
+test/shrincs_tests.cpp(28): Leaving test case "regtest_only"; testing time: 149us
+test/shrincs_tests.cpp(40): Entering test case "regtest_pq_isolation"
+test/shrincs_tests.cpp(40): Leaving test case "regtest_pq_isolation"; testing time: 155us
+test/shrincs_tests.cpp(73): Entering test case "regtest_pq_group_scope"
+test/shrincs_tests.cpp(73): Leaving test case "regtest_pq_group_scope"; testing time: 51us
+test/shrincs_tests.cpp(102): Entering test case "regtest_falcon_public_arithmetic"
+test/shrincs_tests.cpp(102): Leaving test case "regtest_falcon_public_arithmetic"; testing time: 452us
+test/shrincs_tests.cpp(142): Entering test case "witness_scope"
+test/shrincs_tests.cpp(142): Leaving test case "witness_scope"; testing time: 62us
+test/shrincs_tests.cpp(177): Entering test case "reference_signatures"
+test/shrincs_tests.cpp(177): Leaving test case "reference_signatures"; testing time: 5338us
+test/shrincs_tests.cpp(206): Entering test case "reject_malformed_encodings"
+test/shrincs_tests.cpp(206): Leaving test case "reject_malformed_encodings"; testing time: 43us
+test/shrincs_tests.cpp(26): Leaving test suite "shrincs_tests"; testing time: 6405us
+Leaving test module "Litecoin Core Test Suite"; testing time: 9633937us
+
+*** No errors detected
