@@ -1,0 +1,150 @@
+{
+  "scripts_sha256": "c23c22daeacdbe057a8b73b18befa763dbfa43e41fa24a0f26be34248667d665",
+  "tip": "41facdf3b672abe4ae0b533b6a922168d51cdebc7901f9ef1c015a1a0a43e5de",
+  "payments": [
+    {
+      "suite": "0x1",
+      "inputs": 1,
+      "txid": "a694e2174b8ea685a64cb8cf9ea115e24e1db9b6e581713dcc8e1cf3a79bb978",
+      "vbytes": 1030,
+      "failed_kib": {
+        "32": "create_key",
+        "48": "sign_pq"
+      },
+      "kib": 64,
+      "static": 7264,
+      "code": 20432,
+      "stack": {
+        "create_key": 38388,
+        "sign_pq": 51844
+      },
+      "observed_bytes": 59108
+    },
+    {
+      "suite": "0x1",
+      "inputs": 8,
+      "txid": "bd0e3c603dedf755ca87f9931995a43aa5df84ee3e75eff9ae9f52259f7fa4c7",
+      "vbytes": 7862,
+      "failed_kib": {
+        "32": "create_key",
+        "48": "sign_pq"
+      },
+      "kib": 64,
+      "static": 7264,
+      "code": 20432,
+      "stack": {
+        "create_key": 38388,
+        "sign_pq": 51844
+      },
+      "observed_bytes": 59108
+    },
+    {
+      "suite": "0x81",
+      "inputs": 1,
+      "txid": "6d1de6f5b6e0a76c5c91c2a63cf94201b4b5d4a5d30e87e9415843bf417b0565",
+      "vbytes": 1054,
+      "failed_kib": {
+        "32": "create_key",
+        "48": "sign_pq"
+      },
+      "kib": 64,
+      "static": 7400,
+      "code": 85068,
+      "stack": {
+        "create_key": 38388,
+        "sign_pq": 51844,
+        "sign_schnorr": 2636
+      },
+      "observed_bytes": 59244
+    },
+    {
+      "suite": "0x81",
+      "inputs": 8,
+      "txid": "dc2e2fd86b6c74202817f5e4c9b208a9204537c750e7b5ea4c7a8eaa63c9e464",
+      "vbytes": 8058,
+      "failed_kib": {
+        "32": "create_key",
+        "48": "sign_pq"
+      },
+      "kib": 64,
+      "static": 7400,
+      "code": 85068,
+      "stack": {
+        "create_key": 38388,
+        "sign_pq": 51844,
+        "sign_schnorr": 2636
+      },
+      "observed_bytes": 59244
+    },
+    {
+      "suite": "0x2",
+      "inputs": 1,
+      "txid": "0f64dd24440dff35b1accff20ab5981877eb3d135666b62de0211051fea749a0",
+      "vbytes": 488,
+      "failed_kib": {
+        "32": "sign_pq"
+      },
+      "kib": 48,
+      "static": 3816,
+      "code": 116904,
+      "stack": {
+        "create_key": 18332,
+        "sign_pq": 43448
+      },
+      "observed_bytes": 47264
+    },
+    {
+      "suite": "0x2",
+      "inputs": 8,
+      "txid": "e61ecdcf64775f5e26fa9ce79540ed044898bc55284e04232e09af2300a63b65",
+      "vbytes": 3524,
+      "failed_kib": {
+        "32": "sign_pq"
+      },
+      "kib": 48,
+      "static": 3816,
+      "code": 116904,
+      "stack": {
+        "create_key": 18332,
+        "sign_pq": 43448
+      },
+      "observed_bytes": 47264
+    },
+    {
+      "suite": "0x82",
+      "inputs": 1,
+      "txid": "c956c46d560639fcfe279547044fcec315cf83ab092ea5929560be676cb18516",
+      "vbytes": 512,
+      "failed_kib": {
+        "32": "sign_pq"
+      },
+      "kib": 48,
+      "static": 3952,
+      "code": 181580,
+      "stack": {
+        "create_key": 18332,
+        "sign_pq": 43448,
+        "sign_schnorr": 2636
+      },
+      "observed_bytes": 47400
+    },
+    {
+      "suite": "0x82",
+      "inputs": 8,
+      "txid": "1f6a7586cde10da5918e22e2cd9342ba456a4bd57159f6ab6daba0d93c7ccce3",
+      "vbytes": 3720,
+      "failed_kib": {
+        "32": "sign_pq"
+      },
+      "kib": 48,
+      "static": 3952,
+      "code": 181580,
+      "stack": {
+        "create_key": 18332,
+        "sign_pq": 43448,
+        "sign_schnorr": 2636
+      },
+      "observed_bytes": 47400
+    }
+  ]
+}
