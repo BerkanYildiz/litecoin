@@ -1,0 +1,18 @@
+2026-12-14T18:42:46.631000Z TestFramework (INFO): Initializing test directory <regtest-dir>
+2026-12-14T18:43:07.640000Z TestFramework (INFO): taproot-to-hybrids confirmed on both peers, vB [756]
+2026-12-14T18:43:12.072000Z TestFramework (INFO): spend-with-change confirmed on both peers, vB [1097, 555]
+2026-12-14T18:43:47.952000Z TestFramework (INFO): First 3 indices per branch found 2 / 16 unspent outputs
+2026-12-14T18:43:47.984000Z TestFramework (INFO): First 20 indices per branch found 2 / 16 unspent outputs
+2026-12-14T18:43:48.019000Z TestFramework (INFO): First 128 indices per branch found 10 / 16 unspent outputs
+2026-12-14T18:43:48.054000Z TestFramework (INFO): First 256 indices per branch found 16 / 16 unspent outputs
+2026-12-14T18:43:50.516000Z TestFramework (INFO): Gap of 20 using unspent found 2 / 16 outputs
+2026-12-14T18:43:50.517000Z TestFramework (INFO): Gap of 20 using history found 4 / 16 outputs
+2026-12-14T18:44:07.842000Z TestFramework (INFO): rotate-to-other-hybrid confirmed on both peers, vB [8058, 3720]
+2026-12-14T18:44:09.494000Z TestFramework (INFO): prove-replacement-keys confirmed on both peers, vB [1054, 512]
+2026-12-14T18:44:12.934000Z TestFramework (INFO): late-taproot-deposit confirmed on both peers, vB [111]
+2026-12-14T18:44:13.223000Z TestFramework (INFO): Legacy scan found the late deposit, both hybrid scans were empty
+2026-12-14T18:44:19.725000Z TestFramework (INFO): sweep-late-to-ml-dsa confirmed on both peers, vB [111]
+2026-12-14T18:44:20.000000Z TestFramework (INFO): All 16 inputs recovered and rotated, both new keys spent successfully
+2026-12-14T18:44:20.003000Z TestFramework (INFO): Stopping nodes
+2026-12-14T18:44:20.113000Z TestFramework (INFO): Cleaning up <regtest-dir> on exit
+2026-12-14T18:44:20.114000Z TestFramework (INFO): Tests successful

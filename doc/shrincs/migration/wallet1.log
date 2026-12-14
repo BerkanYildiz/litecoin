@@ -1,0 +1,10 @@
+2026-12-14T18:41:03.281000Z TestFramework (INFO): Initializing test directory <regtest-dir>
+2026-12-14T18:41:09.483000Z TestFramework (INFO): mixed-payment approved, 14 inputs, 3876 vB, 7752 litoshi
+2026-12-14T18:41:16.857000Z TestFramework (INFO): Reorganization recovered the same transaction after signer and node restart
+2026-12-14T18:41:20.729000Z TestFramework (INFO): rotate-to-falcon approved, 2 inputs, 1112 vB, 2224 litoshi
+2026-12-14T18:41:22.902000Z TestFramework (INFO): rotate-to-ml approved, 1 inputs, 512 vB, 1024 litoshi
+2026-12-14T18:41:25.076000Z TestFramework (INFO): rotate-back approved, 1 inputs, 1054 vB, 2108 litoshi
+2026-12-14T18:41:29.836000Z TestFramework (INFO): Migration checks passed, 4 stages
+2026-12-14T18:41:29.889000Z TestFramework (INFO): Stopping nodes
+2026-12-14T18:41:30.044000Z TestFramework (INFO): Cleaning up <regtest-dir> on exit
+2026-12-14T18:41:30.044000Z TestFramework (INFO): Tests successful

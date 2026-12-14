@@ -1,0 +1,11 @@
+2026-12-14T18:42:46.561000Z TestFramework (INFO): Initializing test directory <regtest-dir>
+2026-12-14T18:42:48.766000Z TestFramework (INFO): funding: 271 bytes, 1069 WU, 268 vB
+2026-12-14T18:42:48.796000Z TestFramework (INFO): Default regtest policy rejects an unknown witness input
+2026-12-14T18:42:52.338000Z TestFramework (INFO): compact: 697 bytes, 979 WU, 245 vB
+2026-12-14T18:42:52.426000Z TestFramework (INFO): recovery: 5926 bytes, 6208 WU, 1552 vB
+2026-12-14T18:42:52.450000Z TestFramework (INFO): Exercise multi-input and batched payments
+2026-12-14T18:42:52.494000Z TestFramework (INFO): two_inputs: 1339 bytes, 1744 WU, 436 vB
+2026-12-14T18:42:52.525000Z TestFramework (INFO): ten_payments_and_change: 1127 bytes, 2699 WU, 675 vB
+2026-12-14T18:42:52.670000Z TestFramework (INFO): Stopping nodes
+2026-12-14T18:42:52.823000Z TestFramework (INFO): Cleaning up <regtest-dir> on exit
+2026-12-14T18:42:52.823000Z TestFramework (INFO): Tests successful

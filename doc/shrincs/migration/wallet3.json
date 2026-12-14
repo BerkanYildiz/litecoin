@@ -1,0 +1,81 @@
+{
+  "rate_litoshi_per_vb": 2,
+  "sweeps": [
+    {
+      "stage": "mixed-payment",
+      "target": [
+        5,
+        1
+      ],
+      "inputs": 14,
+      "txid": "3e15ba744c04916c682d689d4b98c71b5ea76be7f16cc3b357dda27f78320775",
+      "vsize": 3876,
+      "policy_vsize": 3876,
+      "fee": 7752,
+      "preview_us": 124822,
+      "prepare_us": 237876,
+      "change_value": 1899972248,
+      "change_index": 0
+    },
+    {
+      "stage": "rotate-to-falcon",
+      "target": [
+        5,
+        2
+      ],
+      "inputs": 2,
+      "txid": "c447d6787980e3b17af30effcf71bd81087743d9698d8703e0f26d64467f08fb",
+      "vsize": 1112,
+      "policy_vsize": 1112,
+      "fee": 2224,
+      "preview_us": 260919,
+      "prepare_us": 268070,
+      "change_value": 2099950024,
+      "change_index": 0
+    },
+    {
+      "stage": "rotate-to-ml",
+      "target": [
+        5,
+        1
+      ],
+      "inputs": 1,
+      "txid": "42316a57e5fb32c14eaea0871c76eaec198a67e2ecf8f0b327d78889d7625258",
+      "vsize": 512,
+      "policy_vsize": 512,
+      "fee": 1024,
+      "preview_us": 186018,
+      "prepare_us": 270009,
+      "change_value": 2099949000,
+      "change_index": 1
+    },
+    {
+      "stage": "rotate-back",
+      "target": [
+        5,
+        2
+      ],
+      "inputs": 1,
+      "txid": "d8700607c79b7d5e567483881e327042c124ab470f070f90ce00a64b9db6a745",
+      "vsize": 1054,
+      "policy_vsize": 1054,
+      "fee": 2108,
+      "preview_us": 342058,
+      "prepare_us": 425708,
+      "change_value": 2099946892,
+      "change_index": 1
+    }
+  ],
+  "checks": [
+    "incomplete range and missing policy refused",
+    "classical or unknown target, excess amount, changed terms, busy journal and stale tip refused",
+    "signer exit, node restart, identical saved transaction relayed once",
+    "journal-free restore detects untracked mempool activity",
+    "longer competing chain removed confirmation, original txid returned and reconfirmed",
+    "late Taproot receipt detected after a confirmed backup-only restore",
+    "both algorithms rotated and spent, no confirmed change address reused",
+    "separate journals, conflicting spend refused both before and after confirmation"
+  ],
+  "restore_us": 2451756,
+  "resume_us": 125344
+}

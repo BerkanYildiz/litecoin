@@ -1,0 +1,14 @@
+2026-12-14T18:40:50.129000Z TestFramework (INFO): Initializing test directory <regtest-dir>
+2026-12-14T18:40:54.878000Z TestFramework (INFO): Default relay rejected v5, enabled relay accepted the same spend
+2026-12-14T18:40:56.104000Z TestFramework (INFO): ML-DSA-44 same, 1 proofs, 1343 vB
+2026-12-14T18:40:57.757000Z TestFramework (INFO): ML-DSA-44 distinct, 8 proofs, 8058 vB
+2026-12-14T18:40:58.129000Z TestFramework (INFO): ML-DSA-44 two runs, 2 proofs, 2302 vB
+2026-12-14T18:40:58.596000Z TestFramework (INFO): ML-DSA-44 alternating, 8 proofs, 8058 vB
+2026-12-14T18:40:59.902000Z TestFramework (INFO): Falcon-padded-512 same, 1 proofs, 801 vB
+2026-12-14T18:41:01.563000Z TestFramework (INFO): Falcon-padded-512 distinct, 8 proofs, 3720 vB
+2026-12-14T18:41:01.957000Z TestFramework (INFO): Falcon-padded-512 two runs, 2 proofs, 1218 vB
+2026-12-14T18:41:02.440000Z TestFramework (INFO): Falcon-padded-512 alternating, 8 proofs, 3720 vB
+2026-12-14T18:41:02.647000Z TestFramework (INFO): 36 transactions confirmed, 30 negative cases including 12 invalid blocks
+2026-12-14T18:41:02.699000Z TestFramework (INFO): Stopping nodes
+2026-12-14T18:41:02.875000Z TestFramework (INFO): Cleaning up <regtest-dir> on exit
+2026-12-14T18:41:02.875000Z TestFramework (INFO): Tests successful

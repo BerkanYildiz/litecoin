@@ -1,0 +1,23 @@
+2026-12-14T18:42:46.559000Z TestFramework (INFO): Initializing test directory <regtest-dir>
+2026-12-14T18:42:54.106000Z TestFramework (INFO): ML-DSA-44: 1 in, 1 out, 3836 B, 4118 WU, 1030 vB, 32 sigops, 1030 policy vB
+2026-12-14T18:42:54.157000Z TestFramework (INFO): ML-DSA-44: 2 in, 1 out, 7617 B, 8022 WU, 2006 vB, 64 sigops, 2006 policy vB
+2026-12-14T18:42:54.168000Z TestFramework (INFO): ML-DSA-44: 1 in, 11 out, 4266 B, 5838 WU, 1460 vB, 32 sigops, 1460 policy vB
+2026-12-14T18:42:54.352000Z TestFramework (INFO): ML-DSA-44+Schnorr: 1 in, 1 out, 3934 B, 4216 WU, 1054 vB, 33 sigops, 1054 policy vB
+2026-12-14T18:42:54.409000Z TestFramework (INFO): ML-DSA-44+Schnorr: 2 in, 1 out, 7813 B, 8218 WU, 2055 vB, 66 sigops, 2055 policy vB
+2026-12-14T18:42:54.439000Z TestFramework (INFO): ML-DSA-44+Schnorr: 1 in, 11 out, 4364 B, 5936 WU, 1484 vB, 33 sigops, 1484 policy vB
+2026-12-14T18:42:54.618000Z TestFramework (INFO): Falcon-padded-512: 1 in, 1 out, 1667 B, 1949 WU, 488 vB, 32 sigops, 488 policy vB
+2026-12-14T18:42:54.647000Z TestFramework (INFO): Falcon-padded-512: 2 in, 1 out, 3279 B, 3684 WU, 921 vB, 64 sigops, 921 policy vB
+2026-12-14T18:42:54.655000Z TestFramework (INFO): Falcon-padded-512: 1 in, 11 out, 2097 B, 3669 WU, 918 vB, 32 sigops, 918 policy vB
+2026-12-14T18:42:54.864000Z TestFramework (INFO): Falcon-padded-512+Schnorr: 1 in, 1 out, 1765 B, 2047 WU, 512 vB, 33 sigops, 512 policy vB
+2026-12-14T18:42:54.875000Z TestFramework (INFO): Falcon-padded-512+Schnorr: 2 in, 1 out, 3475 B, 3880 WU, 970 vB, 66 sigops, 970 policy vB
+2026-12-14T18:42:54.902000Z TestFramework (INFO): Falcon-padded-512+Schnorr: 1 in, 11 out, 2195 B, 3767 WU, 942 vB, 33 sigops, 942 policy vB
+2026-12-14T18:42:55.084000Z TestFramework (INFO): SQIsign-p324-3: 1 in, 1 out, 383 B, 665 WU, 167 vB, 256 sigops, 1280 policy vB
+2026-12-14T18:42:55.210000Z TestFramework (INFO): SQIsign-p324-3: 2 in, 1 out, 711 B, 1116 WU, 279 vB, 512 sigops, 2560 policy vB
+2026-12-14T18:42:55.273000Z TestFramework (INFO): SQIsign-p324-3: 1 in, 11 out, 813 B, 2385 WU, 597 vB, 256 sigops, 1280 policy vB
+2026-12-14T18:42:55.712000Z TestFramework (INFO): SQIsign-p324-3+Schnorr: 1 in, 1 out, 481 B, 763 WU, 191 vB, 257 sigops, 1285 policy vB
+2026-12-14T18:42:55.901000Z TestFramework (INFO): SQIsign-p324-3+Schnorr: 2 in, 1 out, 907 B, 1312 WU, 328 vB, 514 sigops, 2570 policy vB
+2026-12-14T18:42:55.981000Z TestFramework (INFO): SQIsign-p324-3+Schnorr: 1 in, 11 out, 911 B, 2483 WU, 621 vB, 257 sigops, 1285 policy vB
+2026-12-14T18:42:56.154000Z TestFramework (INFO): Mixed: 6 in, 1 out, 11791 B, 12688 WU, 3172 vB, 643 sigops, 3215 policy vB
+2026-12-14T18:42:56.853000Z TestFramework (INFO): Stopping nodes
+2026-12-14T18:42:57.167000Z TestFramework (INFO): Cleaning up <regtest-dir> on exit
+2026-12-14T18:42:57.167000Z TestFramework (INFO): Tests successful

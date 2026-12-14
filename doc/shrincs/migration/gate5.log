@@ -1,0 +1,3 @@
+main Error: -regtestpq requires -regtest
+test Error: -regtestpq requires -regtest
+signet Error: -regtestpq requires -regtest
