@@ -1,0 +1,151 @@
+{
+  "scope": {
+    "network": "regtest",
+    "profile": "Litecoin/Regtest/PQ/Restore/v1",
+    "suites": [
+      129,
+      130
+    ],
+    "branches": [
+      0,
+      1
+    ],
+    "end_exclusive": 256
+  },
+  "gap_control": {
+    "unspent": {
+      "gap": 20,
+      "utxos": 2
+    },
+    "history": {
+      "gap": 20,
+      "utxos": 4
+    }
+  },
+  "transactions": [
+    {
+      "stage": "taproot-to-hybrids",
+      "txid": "0e00bda10534087d4c7cd96ee560a3c5f250f3ff92642d2c20564e6ed36b7b4a",
+      "source": "Taproot",
+      "inputs": 1,
+      "outputs": 16,
+      "bytes": 807,
+      "weight": 3024,
+      "vsize": 756
+    },
+    {
+      "stage": "spend-with-change",
+      "txid": "e4a88327d457b9e5b1cf0ebada113d27c7af05257dbc5fab3f23816b36c48c56",
+      "source": "ML-DSA-44",
+      "inputs": 1,
+      "outputs": 2,
+      "bytes": 3977,
+      "weight": 4388,
+      "vsize": 1097
+    },
+    {
+      "stage": "spend-with-change",
+      "txid": "8c25824690d00d1966f0a543164e3cc59d5ea0ad896a5d1eab09c4a9e3780e61",
+      "source": "Falcon-padded-512",
+      "inputs": 1,
+      "outputs": 2,
+      "bytes": 1808,
+      "weight": 2219,
+      "vsize": 555
+    },
+    {
+      "stage": "rotate-to-other-hybrid",
+      "txid": "539af43cda9b475a1f3241cd3cc1122e91caf06f4cecb296337130ac7b013f9c",
+      "source": "ML-DSA-44",
+      "inputs": 8,
+      "outputs": 1,
+      "bytes": 31087,
+      "weight": 32230,
+      "vsize": 8058
+    },
+    {
+      "stage": "rotate-to-other-hybrid",
+      "txid": "02c14c16c23b386867100f64636af6a26ee524f44ee1516d1175306e670d28d9",
+      "source": "Falcon-padded-512",
+      "inputs": 8,
+      "outputs": 1,
+      "bytes": 13735,
+      "weight": 14878,
+      "vsize": 3720
+    },
+    {
+      "stage": "prove-replacement-keys",
+      "txid": "ea6e4dcfffc2f450a0c0b3301a2a100dcc038cbd2845f0d37ad5326c25b7e248",
+      "source": "ML-DSA-44",
+      "inputs": 1,
+      "outputs": 1,
+      "bytes": 3934,
+      "weight": 4216,
+      "vsize": 1054
+    },
+    {
+      "stage": "prove-replacement-keys",
+      "txid": "a72ac9828d37640b63f4b1539e4c49fca02050c6546640f22a828807d8acc0a7",
+      "source": "Falcon-padded-512",
+      "inputs": 1,
+      "outputs": 1,
+      "bytes": 1765,
+      "weight": 2047,
+      "vsize": 512
+    },
+    {
+      "stage": "late-taproot-deposit",
+      "txid": "dbe27ca9e5acedd53c71792ac3283d5f3f4333f3cc79e1cc7889e984e995505a",
+      "source": "Taproot",
+      "inputs": 1,
+      "outputs": 1,
+      "bytes": 162,
+      "weight": 444,
+      "vsize": 111
+    },
+    {
+      "stage": "sweep-late-to-ml-dsa",
+      "txid": "e3492259087329b101d9ca0c2152aec8d4669704fb01b88214a4cf239685af6f",
+      "source": "Taproot",
+      "inputs": 1,
+      "outputs": 1,
+      "bytes": 162,
+      "weight": 444,
+      "vsize": 111
+    }
+  ],
+  "blocks": [
+    "fed6366d2bff9fa1309bf1d803347cd242c75c4f62310deaaf92b93ab0a230e0",
+    "c826ee3da3419e11ec3ffed88c793a3bb78e45b27cf62a6b11973398c8e45fa8",
+    "98075b59310ab707915b1eea1a09b3832a98ca726b395a83ecab1d5ce324fe0b",
+    "799e3bfe96b99f9989e767d3f56979d3f49a2beab9c6e928f217b01b68e244bb",
+    "e9cb0ff8305939ccdd0481774ca2137b59b40855de7aef2a66d9a05225a84ea7",
+    "37933917260a0477278ad126efe171acae8256a59ca41d4b0e306a4e414cf42f"
+  ],
+  "scans": [
+    {
+      "indices_per_branch": 3,
+      "utxos": 2,
+      "litoshi": 400000000,
+      "full_window": false
+    },
+    {
+      "indices_per_branch": 20,
+      "utxos": 2,
+      "litoshi": 400000000,
+      "full_window": false
+    },
+    {
+      "indices_per_branch": 128,
+      "utxos": 10,
+      "litoshi": 2000000000,
+      "full_window": false
+    },
+    {
+      "indices_per_branch": 256,
+      "utxos": 16,
+      "litoshi": 2999960000,
+      "full_window": true
+    }
+  ]
+}
