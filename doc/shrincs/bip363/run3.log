@@ -1,0 +1,25 @@
+2026-12-16T10:06:09.157000Z TestFramework (INFO): Initializing test directory <test-dir>
+2026-12-16T10:06:27.257000Z TestFramework (INFO): clean falcon512 512 vB
+2026-12-16T10:06:27.513000Z TestFramework (INFO): clean mldsa44 1054 vB
+2026-12-16T10:06:30.337000Z TestFramework (INFO): before_commit falcon512 512 vB
+2026-12-16T10:06:30.364000Z TestFramework (INFO): before_commit mldsa44 1054 vB
+2026-12-16T10:06:30.380000Z TestFramework (INFO): after_commit falcon512 512 vB
+2026-12-16T10:06:30.413000Z TestFramework (INFO): after_commit mldsa44 1054 vB
+2026-12-16T10:06:30.445000Z TestFramework (INFO): after_sign falcon512 512 vB
+2026-12-16T10:06:30.477000Z TestFramework (INFO): after_sign mldsa44 1054 vB
+2026-12-16T10:06:30.700000Z TestFramework (INFO): old_snapshot falcon512 512 vB
+2026-12-16T10:06:30.732000Z TestFramework (INFO): old_snapshot mldsa44 1054 vB
+2026-12-16T10:06:31.134000Z TestFramework (INFO): backup_only falcon512 512 vB
+2026-12-16T10:06:31.161000Z TestFramework (INFO): backup_only mldsa44 1054 vB
+2026-12-16T10:06:31.403000Z TestFramework (INFO): second_copy falcon512 512 vB
+2026-12-16T10:06:31.435000Z TestFramework (INFO): second_copy mldsa44 1054 vB
+2026-12-16T10:06:33.684000Z TestFramework (INFO): clean shrincs 245 vB
+2026-12-16T10:06:36.040000Z TestFramework (INFO): before_commit shrincs 245 vB
+2026-12-16T10:06:38.461000Z TestFramework (INFO): after_commit shrincs 249 vB
+2026-12-16T10:06:40.971000Z TestFramework (INFO): after_sign shrincs 249 vB
+2026-12-16T10:06:57.638000Z TestFramework (INFO): old_snapshot shrincs 1552 vB
+2026-12-16T10:07:16.943000Z TestFramework (INFO): backup_only shrincs 1552 vB
+2026-12-16T10:07:34.424000Z TestFramework (INFO): second_copy shrincs 1552 vB
+2026-12-16T10:07:35.918000Z TestFramework (INFO): Stopping nodes
+2026-12-16T10:07:36.086000Z TestFramework (INFO): Cleaning up <test-dir> on exit
+2026-12-16T10:07:36.086000Z TestFramework (INFO): Tests successful

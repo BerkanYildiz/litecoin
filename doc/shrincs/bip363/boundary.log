@@ -1,0 +1,9 @@
+2026-12-16T10:07:06.051000Z TestFramework (INFO): Initializing test directory <test-dir>
+2026-12-16T10:07:21.262000Z TestFramework (INFO): depth=32 signature=1047 vB=370 obsolete_padding_rejected=0
+2026-12-16T10:07:21.404000Z TestFramework (INFO): depth=33 signature=1063 vB=374 obsolete_padding_rejected=1
+2026-12-16T10:07:21.660000Z TestFramework (INFO): depth=64 signature=1559 vB=498 obsolete_padding_rejected=4
+2026-12-16T10:07:21.929000Z TestFramework (INFO): depth=65 signature=1575 vB=502 obsolete_padding_rejected=4
+2026-12-16T10:07:22.881000Z TestFramework (INFO): depth=255 signature=4615 vB=1262 obsolete_padding_rejected=4
+2026-12-16T10:07:23.282000Z TestFramework (INFO): Stopping nodes
+2026-12-16T10:07:23.462000Z TestFramework (INFO): Cleaning up <test-dir> on exit
+2026-12-16T10:07:23.462000Z TestFramework (INFO): Tests successful

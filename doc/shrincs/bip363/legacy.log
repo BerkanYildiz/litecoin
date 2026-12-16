@@ -1,0 +1,6 @@
+2026-12-16T10:03:57.378000Z TestFramework (INFO): Initializing test directory <test-dir>
+2026-12-16T10:04:01.988000Z TestFramework (INFO): Device A produced the 548-byte counter-zero fixture and exited without broadcasting
+2026-12-16T10:04:17.519000Z TestFramework (INFO): Device B restored the same key and both nodes confirmed the 5777-byte stateless signature
+2026-12-16T10:04:17.572000Z TestFramework (INFO): Stopping nodes
+2026-12-16T10:04:17.727000Z TestFramework (INFO): Cleaning up <test-dir> on exit
+2026-12-16T10:04:17.727000Z TestFramework (INFO): Tests successful
